@@ -14,6 +14,20 @@
 .aviso-seg p{margin:0 0 8px;font-size:15px;line-height:1.5;color:#3A2A26;max-width:46em}
 .aviso-seg p:last-child{margin-bottom:0}
 .aviso-seg b{color:#8E2F22}
+.aviso-ref{margin:0 44px 10px;padding:16px 20px 14px;border:1.5px solid var(--line);border-left:6px solid var(--mostaza);border-radius:12px;background:#fff}
+.ar-tit{margin:0 0 8px!important;font-family:var(--display);font-weight:700;font-size:19px;color:var(--navy)}
+.aviso-ref p{margin:0 0 9px;font-size:15px;line-height:1.55;max-width:46em}
+.aviso-ref p:last-child{margin-bottom:0}
+.ar-lead{font-size:15.5px!important;margin-bottom:12px!important}
+.ar-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px}
+.ar-q{background:#F6F1F6;background:color-mix(in srgb,var(--mostaza) 9%,#fff);border-radius:10px;padding:11px 14px 12px}
+.ar-q b{display:block;color:var(--acento-t,var(--mostaza));font-size:15.5px;line-height:1.3;margin-bottom:4px}
+.ar-q span{display:block;font-size:14px;line-height:1.45;color:var(--ink)}
+.ar-cierre{border-top:1.5px solid var(--line);padding-top:10px;font-size:14.5px!important;font-style:italic}
+@media (max-width:720px){.ar-grid{grid-template-columns:1fr;gap:8px}}
+@media print{.ar-grid{gap:4px;margin-bottom:4px}.ar-q{padding:4px 8px}.ar-q b{font-size:10.5px;margin:0}.ar-q span{font-size:10px}.ar-cierre{padding-top:3px}}
+@media (max-width:720px){.aviso-ref{margin:0 14px 10px;padding:14px 16px 12px}.aviso-ref p{font-size:14.5px}.ar-tit{font-size:17.5px}}
+@media print{.aviso-ref{margin:0 22px 6px;padding:6px 10px}.aviso-ref p{font-size:10.5px;margin-bottom:3px}.ar-tit{font-size:12px}}
 .retiro{margin-top:16px;padding:12px 16px;border-radius:12px;border:1.5px dashed var(--line);background:#fff}
 .retiro-tit{font-weight:700;color:var(--navy);margin:0 0 4px!important}
 .retiro p{font-size:14.5px;margin:0}
@@ -48,7 +62,7 @@ button{font-family:inherit}
 /* Apertura: título + lateral tintado, sin hueco entre ambos */
 .apertura{display:grid;grid-template-columns:1.6fr 1fr}
 .ap-tit{padding:40px 36px 26px 44px}
-.overline{font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mostaza);margin:0 0 14px}
+.overline{font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--acento-t,var(--mostaza));margin:0 0 14px}
 h1{font-family:var(--display);font-weight:800;font-size:64px;line-height:.98;letter-spacing:-.03em;color:var(--navy);margin:0 0 16px}
 .sub{font-size:17px;color:var(--muted);margin:0 0 18px;max-width:34em}
 .ilustracion{display:block;width:100%;height:auto;margin-top:6px}
@@ -66,14 +80,14 @@ h1{font-family:var(--display);font-weight:800;font-size:64px;line-height:.98;let
 .marco-txt p{margin:0 0 12px;font-size:14.5px;line-height:1.55;break-inside:avoid}
 .caso{margin-top:8px;display:flex;gap:14px;align-items:flex-start;background:var(--tint-2);border-left:3px solid var(--mostaza);padding:12px 16px}
 .caso p{margin:0;font-size:14.5px}
-.tag{flex:none;font-weight:700;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mostaza);padding-top:2px}
+.tag{flex:none;font-weight:700;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--acento-t,var(--mostaza));padding-top:2px}
 
 /* Pasos */
 .paso{display:grid;grid-template-columns:128px 1fr;border-top:1px solid var(--line-soft)}
 .margen{position:relative;padding:30px 0 0 44px}
 .margen::after{content:"";position:absolute;left:62px;top:96px;bottom:-30px;border-left:2px dotted var(--line)}
 .paso:last-of-type .margen::after{display:none}
-.num{display:block;font-family:var(--display);font-weight:800;font-size:54px;line-height:1;color:var(--mostaza);letter-spacing:-.04em}
+.num{display:block;font-family:var(--display);font-weight:800;font-size:54px;line-height:1;color:var(--acento-t,var(--mostaza));letter-spacing:-.04em}
 .rotulo{display:block;margin-top:8px;font-weight:700;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);max-width:80px;line-height:1.25;position:relative;z-index:1;background:#fff;padding-bottom:6px}
 .cuerpo{padding:30px 44px 30px 6px;min-width:0}
 h2{font-family:var(--display);font-weight:700;font-size:30px;line-height:1.1;letter-spacing:-.02em;color:var(--navy);margin:2px 0 10px}
@@ -151,7 +165,7 @@ body.sin-ejemplos .ejemplo,body.sin-ejemplos .caso{display:none}
 #soloProducto{display:none}
 .bosq-ajustes{display:none;margin:4px 0 10px;background:var(--tint-2);border-radius:8px;padding:12px 16px 8px}
 .bosq-ajustes.on{display:block}
-.bosq-ajustes .aj-tit{margin:0 0 6px;font-weight:700;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mostaza)}
+.bosq-ajustes .aj-tit{margin:0 0 6px;font-weight:700;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--acento-t,var(--mostaza))}
 .bosq-ajustes ul{margin:0;padding-left:18px}
 .bosq-ajustes li{font-size:14px;color:#3A4160;margin:0 0 6px}
 [hidden]{display:none!important}
@@ -165,7 +179,7 @@ body.en-selector .tb-acciones,body.en-selector .tb-estado{display:none}
 .opcion--rec{border:2px solid var(--navy)}
 .op-tag{position:absolute;top:-11px;left:16px;background:var(--mostaza);color:#fff;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:4px}
 .op-top{display:flex;align-items:baseline;gap:8px}
-.op-num{font-family:var(--display);font-weight:800;font-size:54px;line-height:1;color:var(--mostaza);letter-spacing:-.04em}
+.op-num{font-family:var(--display);font-weight:800;font-size:54px;line-height:1;color:var(--acento-t,var(--mostaza));letter-spacing:-.04em}
 .op-unidad{font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--navy)}
 .op-nombre{font-family:var(--display);font-weight:700;font-size:27px;line-height:1.1;color:var(--navy);letter-spacing:-.02em;margin-top:6px}
 .op-tiempo{font-size:13.5px;font-weight:700;color:var(--muted)}
@@ -180,7 +194,7 @@ body.en-selector .tb-acciones,body.en-selector .tb-estado{display:none}
 .sel-guia-movil h4{font-family:var(--display);font-weight:700;font-size:15px;color:var(--navy);margin:14px 0 2px}
 .sel-guia-movil p{font-size:14.5px;color:var(--muted);margin:0}
 .entrada{padding:26px 44px 24px;border-top:1px solid var(--line-soft)}
-.entrada-tit{margin:0 0 8px;font-weight:700;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mostaza)}
+.entrada-tit{margin:0 0 8px;font-weight:700;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--acento-t,var(--mostaza))}
 .entrada p.lead{font-family:var(--display);font-weight:500;font-size:21px;line-height:1.35;letter-spacing:-.01em;color:var(--navy);margin:0 0 12px;max-width:36em}
 .entrada p{font-size:16px;margin:0 0 10px;max-width:42em}
 .entrada p:last-child{margin-bottom:0}
@@ -226,7 +240,7 @@ body.breve .ap-tit{padding-bottom:30px}
   .margen::after{display:none}
   .num{font-size:40px}
   .rotulo{max-width:none;margin-top:0}
-  .cuerpo{padding:6px 20px 24px}
+  .cuerpo,body.breve .cuerpo{padding:6px 20px 24px}
   h2{font-size:26px}
   .dos{grid-template-columns:1fr}
   .escala-btns{grid-template-columns:repeat(6,1fr);gap:6px}
@@ -349,18 +363,57 @@ body.breve .ap-tit{padding-bottom:30px}
   .chip[aria-pressed="true"]::before{content:"● "}
 }
 
+.barra-fija{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:flex-end;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));pointer-events:none}
+.barra-fija > *{pointer-events:auto}
+.ayuda-fija{font:700 14px/1.2 var(--body);background:#fff;color:#8E2F22;border:2px solid #B5452F;border-radius:999px;padding:11px 16px;min-height:44px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.14)}
+.ayuda-fija:focus-visible,.np-btn:focus-visible,.tel:focus-visible{outline:3px solid #8E2F22;outline-offset:2px}
+.nav-pasos{flex:1;display:flex;align-items:center;gap:8px;min-width:0}
+.nav-pasos[hidden]{display:none}
+.np-btn{font:700 15px/1.2 var(--body);min-height:44px;padding:10px 14px;border-radius:10px;border:2px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer}
+.np-btn--sig{background:var(--navy);color:#fff}
+.np-btn[disabled]{opacity:.35;cursor:default}
+.np-cuenta{font:700 13.5px/1.2 var(--body);color:var(--ink);white-space:nowrap}
+body.uno .barra-fija{background:#fff;border-top:1.5px solid var(--line);box-shadow:0 -4px 16px rgba(0,0,0,.07)}
+body.uno .ayuda-fija{box-shadow:none;padding:9px 12px;font-size:13px}
+html .sheet{margin-bottom:84px}
+.dlg-fondo{position:fixed;inset:0;z-index:60;background:rgba(15,20,30,.55);display:flex;align-items:center;justify-content:center;padding:18px}
+.dlg-fondo[hidden]{display:none}
+.dlg{background:#fff;color:#1D2230;max-width:460px;width:100%;border-radius:16px;padding:22px 22px 20px;max-height:92vh;overflow:auto}
+.dlg h2{margin:0 0 8px;font-size:24px}
+.dlg p{margin:0 0 12px;font-size:15.5px;line-height:1.5}
+.dlg-nota{font-size:14.5px!important}
+.tel-lista{display:grid;gap:8px;margin:0 0 14px}
+.tel{display:flex;flex-direction:column;gap:2px;text-decoration:none;border:2px solid #C9B2AC;border-radius:12px;padding:11px 14px;color:#1D2230;background:#fff}
+.tel b{font-size:18px;color:#8E2F22}
+.tel span{font-size:14px;line-height:1.35}
+.tel--911{background:#8E2F22;border-color:#8E2F22;color:#fff}.tel--911 b{color:#fff}
+.pausa{display:none;margin:12px 0;border:2px solid #B5452F;border-radius:14px;background:#fff;padding:16px 18px;color:#1D2230}
+.pausa.on{display:block}
+.pausa{scroll-margin-top:120px}
+.pausa h3{margin:0 0 8px;font-size:19px;line-height:1.25;color:#8E2F22}
+.pausa p{margin:0 0 10px;font-size:15.5px;line-height:1.5;max-width:44em}
+.pausa .tel-lista{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.pausa-msj{border:1.5px dashed #B5452F;border-radius:10px;padding:10px 14px;font-weight:700}
+.pausa-acc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px!important}
+.pausa-acc .btn{text-decoration:none;display:inline-flex;align-items:center}
+.aviso-ios{margin:0 44px 10px;font-size:14px;line-height:1.45;color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:9px 14px;background:#fff}
+@media (max-width:720px){.aviso-ios{margin:0 14px 10px}}
+@media screen{body.uno #hoja > .fuera{display:none!important}}
+@media screen and (max-width:720px){body.en-medio .tb-acciones .tb-btn:not(#btnModo){display:none}}
+@media print{.barra-fija,.dlg-fondo,.pausa,.aviso-ios{display:none!important}html .sheet{margin-bottom:0}}
+
 .carta{background:#fff;border:1.5px solid var(--line);border-left:5px solid var(--mostaza);border-radius:8px;padding:22px 26px;font-size:15.5px;line-height:1.6;color:var(--ink);break-inside:avoid}
 .carta p{margin:0 0 12px}
 .carta .c-saludo{font-family:var(--display);font-weight:700;font-size:22px;color:var(--navy)}
 .carta .c-firma{margin-top:18px;font-weight:700;color:var(--navy)}
 .cert{border:2.5px solid var(--navy);border-radius:6px;padding:8px;background:#fff;break-inside:avoid}
 .cert-in{border:1.5px solid var(--mostaza);border-radius:3px;padding:30px 28px 24px;text-align:center}
-.cert-over{margin:0;font-weight:700;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--mostaza)}
+.cert-over{margin:0;font-weight:700;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--acento-t,var(--mostaza))}
 .cert-tit{margin:6px 0 18px;font-family:var(--display);font-weight:800;font-size:34px;line-height:1.05;color:var(--navy);letter-spacing:-.02em}
 .cert-txt{margin:0 0 6px;font-size:16px;color:#3A4160}
 .cert-nombre{margin:4px auto 10px;font-family:var(--display);font-weight:700;font-size:30px;color:var(--navy);border-bottom:1.5px solid var(--line);display:inline-block;min-width:60%;padding:0 10px 4px}
 .cert-cita{margin:16px auto 10px;max-width:34em;background:var(--tint-2);border-radius:6px;padding:12px 16px;font-size:15px;color:var(--ink)}
-.cert-cita span{display:block;font-weight:700;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mostaza);margin-bottom:4px}
+.cert-cita span{display:block;font-weight:700;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--acento-t,var(--mostaza));margin-bottom:4px}
 .cert-firmas{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px;font-size:12.5px;color:var(--muted)}
 .cert-linea{display:block;border-bottom:1.5px solid var(--ink);min-height:24px;margin-bottom:4px;font-size:14px;color:var(--ink)}
 @media (max-width:720px){.cert-tit{font-size:26px}.cert-nombre{font-size:24px}.cert-firmas{grid-template-columns:1fr}.carta{padding:18px}}
@@ -369,7 +422,7 @@ body.breve .ap-tit{padding-bottom:30px}
 .cert-fecha{margin:16px 0 0;font-size:13px;color:var(--muted)}
 .cert-firma-t{font-weight:700}
 .solicitud{background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:20px 22px}
-.sol-over,.cm-over{margin:0;font-weight:700;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--mostaza)}
+.sol-over,.cm-over{margin:0;font-weight:700;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--acento-t,var(--mostaza))}
 .sol-tit{margin:4px 0 12px;font-family:var(--display);font-weight:700;font-size:26px;color:var(--navy)}
 .sol-datos{display:grid;grid-template-columns:150px 1fr;gap:6px 16px;margin:0 0 14px;font-size:15px}
 .sol-datos dt{font-weight:700;color:var(--navy)}
@@ -383,18 +436,22 @@ body.breve .ap-tit{padding-bottom:30px}
 .cert-modo h3{font-family:var(--display);font-weight:700;font-size:20px;color:var(--navy);margin:24px 0 8px}
 .cm-campos{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px 18px;margin-top:10px}
 .cm-campos label{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--navy)}
+.cert-sello{border:1.5px solid var(--line);border-radius:10px;padding:10px 14px;font-weight:700;font-size:15px;margin:0 0 14px}
+.cert-sello--si{border-color:#2E7D4F;background:#EFF8F2;color:#1E5A37}
+.cert-sello--no{border-color:#8F5908;background:#FFF8EA;color:#6B4206}
+.firma-cod{font:14px/1.5 Consolas,monospace;word-break:break-all;border:1.5px dashed var(--navy);border-radius:10px;padding:12px 14px}
 @media print{.sol-acciones,.sol-msg{display:none!important}}
 body.cert-modo-body .tb-acciones,body.cert-modo-body .tb-estado,body.cert-modo-body #btnCambiar{display:none!important}
 @media (max-width:720px){.sol-datos{grid-template-columns:1fr;gap:2px}.sol-datos dd{margin-bottom:8px}.cm-campos{grid-template-columns:1fr}.cert-modo{padding:26px 18px 34px}}
 
-:root{--navy:#40205A;--navy-2:#6B3F8C;--tint:#F1E9F6;--tint-2:#F8F3FB;--mostaza:#C9633A;--ink:#24182D;--muted:#66586F;
+:root{--navy:#40205A;--navy-2:#6B3F8C;--tint:#F1E9F6;--tint-2:#F8F3FB;--mostaza:#C9633A;--acento-t:#9E4420;--ink:#24182D;--muted:#66586F;
   --line:#DACBE5;--line-soft:#EBE1F1;--display:'Josefin Sans','Segoe UI',Arial,sans-serif}
 body{background:#EDE5F2}
 .sheet{max-width:800px;border-radius:6px}
 #hoja{counter-reset:cap}
 .apertura{grid-template-columns:1fr;text-align:center}
 .ap-tit{padding:46px 40px 18px}
-.overline{color:var(--mostaza);letter-spacing:.26em}
+.overline{color:var(--acento-t,var(--mostaza));letter-spacing:.26em}
 h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
 .sub{margin:0 auto 14px;font-size:18px}
 .ilustracion{max-width:540px;margin:6px auto 0}
@@ -411,12 +468,12 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
 .margen{padding:0;display:block;text-align:center}
 .margen::after{display:none}
 .margen::before{content:"Capítulo " counter(cap);display:block;font-family:var(--display);font-weight:700;font-size:14px;letter-spacing:.28em;
-  text-transform:uppercase;color:var(--mostaza);margin-bottom:6px}
+  text-transform:uppercase;color:var(--acento-t,var(--mostaza));margin-bottom:6px}
 .num{display:none}
 .rotulo{display:none}
 .cuerpo{max-width:620px;margin:0 auto;padding:0 28px 20px}
 .cuerpo > h2{text-align:center;font-size:34px;font-weight:700;line-height:1.08;letter-spacing:-.01em}
-.cuerpo > h2::after{content:"· · ·";display:block;margin:12px 0 4px;font-size:18px;letter-spacing:.4em;color:var(--mostaza)}
+.cuerpo > h2::after{content:"· · ·";display:block;margin:12px 0 4px;font-size:18px;letter-spacing:.4em;color:var(--acento-t,var(--mostaza))}
 .intro{text-align:center;margin:0 auto 6px}
 .bloque{border-bottom:0}
 .preg{font-weight:700}
@@ -425,7 +482,7 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
 .escala-btns button{border-radius:10px}
 .ejemplo,.caso{border-left:0;border-top:2px solid var(--mostaza);background:var(--tint-2);border-radius:0 0 10px 10px}
 .ejemplo p{font-style:italic}
-.tag{color:var(--mostaza)}
+.tag{color:var(--acento-t,var(--mostaza))}
 .nota{border-radius:10px}
 .bosq{border:0;background:var(--tint-2);border-radius:10px;padding:20px 22px 12px}
 .bosq-head .bosq-tit{font-size:22px}
@@ -455,13 +512,14 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
   <span class="tb-estado" id="tbEstado">Lo que escribes se guarda solo en este dispositivo</span>
   <div class="tb-acciones">
     <button type="button" class="tb-btn" id="btnCambiar">Cambiar versión</button>
+    <button type="button" class="tb-btn" id="btnModo" hidden>Ver paso a paso</button>
     <button type="button" class="tb-btn" id="btnPdf">Guardar PDF</button>
     <button type="button" class="tb-btn" id="btnWord">Descargar Word</button>
     <button type="button" class="tb-btn" id="btnEj">Ocultar ejemplos</button>
     <button type="button" class="tb-btn tb-btn--warn" id="btnLimpiar">Limpiar</button>
   </div>
-  <div class="tb-confirm" id="tbConfirm"><span>¿Borrar todo lo que escribiste en esta versión?</span>
-    <button type="button" class="tb-btn tb-btn--warn" id="tbSi">Sí, borrar</button>
+  <div class="tb-confirm" id="tbConfirm"><span>¿Qué quieres borrar? No se puede deshacer.</span>
+    <button type="button" class="tb-btn tb-btn--warn" id="tbSi">Solo esta versión</button><button type="button" class="tb-btn tb-btn--warn" id="tbTodo">Todo lo de esta herramienta</button>
     <button type="button" class="tb-btn" id="tbNo">Cancelar</button></div>
 </div>
 <div class="sheet selector" id="selector" role="main">
@@ -503,10 +561,33 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
     <div class="opciones" style="--cols:2"><button type="button" class="opcion opcion--rec" data-elegir="basico"><span class="op-tag">Para empezar</span><span class="op-top"><span class="op-num">5</span><span class="op-unidad">pasos</span></span><span class="op-nombre">Básico</span><span class="op-tiempo">De 15 a 20 minutos</span><span class="op-desc">Nombras el problema, ves sus efectos y sus trucos, y rescatas una vez en que no ganó.</span><span class="op-pie"><span class="op-guardado">Tienes respuestas guardadas</span><span class="op-cta">Empezar</span></span></button><button type="button" class="opcion" data-elegir="intermedio"><span class="op-top"><span class="op-num">8</span><span class="op-unidad">pasos</span></span><span class="op-nombre">Intermedio</span><span class="op-tiempo">De 30 a 40 minutos</span><span class="op-desc">Además exploras de dónde viene y de qué ideas se alimenta, tomas postura frente a él e invitas a tu historia a quienes te conocen bien.</span><span class="op-pie"><span class="op-guardado">Tienes respuestas guardadas</span><span class="op-cta">Empezar</span></span></button></div>
     <div class="sel-guia-movil"><h4>¿Cuál elijo?</h4><p>Si es la primera vez que trabajas así, empieza por la básica. La intermedia conviene hacerla después de la básica o con tu terapeuta.</p><h4>Lo que escribes</h4><p>Se guarda solo en este dispositivo y por separado en cada versión.</p></div>
   </section>
-  <footer class="pie">Material de trabajo en psicoterapia · Jesús Valenzuela · Tijuana, Baja California</footer>
+  <footer class="pie">Jesús Valenzuela, psicoterapeuta · Tijuana, Baja California · Material de trabajo en psicoterapia; no sustituye las sesiones.</footer>
 </div>
 <div class="sheet" id="hoja" role="main" hidden></div>
 <div id="soloProducto"></div>
+
+<div class="barra-fija" id="barraFija">
+  <div class="nav-pasos" id="navPasos" hidden>
+    <button type="button" class="np-btn" id="npAnt" aria-label="Paso anterior">Atrás</button>
+    <span class="np-cuenta" id="npCuenta" aria-live="polite"></span>
+    <button type="button" class="np-btn np-btn--sig" id="npSig">Siguiente</button>
+  </div>
+  <button type="button" class="ayuda-fija" id="btnAyuda" aria-haspopup="dialog">Ayuda 24 h</button>
+</div>
+<div class="dlg-fondo" id="dlgAyuda" hidden>
+  <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="dlgTit">
+    <h2 id="dlgTit">Ayuda a cualquier hora</h2>
+    <p>Si tú o alguien cercano está en peligro, o si piensas en hacerte daño, no te quedes a solas con eso.</p>
+    <div class="tel-lista">
+      <a class="tel tel--911" href="tel:911"><b>911</b><span>Peligro inmediato</span></a>
+      <a class="tel" href="tel:8009112000"><b>800 911 2000</b><span>Línea de la Vida: apoyo emocional y crisis, gratis</span></a>
+      <a class="tel" href="tel:079"><b>079, opción 1</b><span>Línea de las Mujeres: violencia, gratis</span></a>
+    </div>
+    <p class="dlg-nota">Avísale también a tu terapeuta. Puede tardar en ver un mensaje: si es urgente, llama primero a uno de estos números.</p>
+    <button type="button" class="btn btn--ghost" id="dlgCerrar">Cerrar</button>
+  </div>
+</div>
+
 <template id="tpl-basico">
   <section class="apertura">
     <div class="ap-tit">
@@ -542,9 +623,9 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
   <section class="entrada"><p class="entrada-tit">Antes de empezar</p><p class="lead">Hay problemas que se meten tanto en la vida que terminan pareciendo parte de uno: «soy así», «siempre me pasa», «no tengo remedio». Y cuando el problema se confunde contigo, cuesta ver las veces en que no ganó.</p><p>Aquí vas a hacer algo distinto: ponerle nombre al problema, mirarlo desde fuera, ver lo que te ha quitado y rescatar los momentos en que tú tuviste la última palabra. Al final, la hoja arma una carta con lo que descubriste, o una solicitud para que tu terapeuta te otorgue un certificado.</p></section>
   <section class="aviso-seg" role="note"><p><b>Esta hoja acompaña el trabajo con tu terapeuta; no lo sustituye.</b> Si el problema tiene que ver con violencia que tú ejerces, con algo muy doloroso que te pasó o con pensamientos de hacerte daño, hazla en sesión y no a solas. Si estás en peligro o piensas en hacerte daño, llama al 911 o a la Línea de la Vida: 800 911 2000, gratis y a cualquier hora.</p></section>
   <section class="marco"><details class="despl marco-bloque"><summary><span class="marco-tit">Por qué funciona</span><span class="despl-btn"><span class="ver">Leer</span><span class="ocultar">Ocultar</span></span></summary><div class="marco-txt"><p>La terapia narrativa parte de una idea sencilla: la persona no es el problema; el problema es el problema (White y Epston, 1990). Ponerle nombre y hablar de él como algo externo, con sus efectos y sus trucos, abre espacio para mirarlo desde fuera y decidir qué lugar quieres darle.</p><p>Las historias dominantes dejan fuera momentos que no encajan con ellas: veces en que el problema quiso ganar y no lo logró. Rescatar esos momentos y entender qué dicen de lo que te importa ayuda a engrosar una historia distinta (White, 2007).</p><p>Las cartas y los certificados son prácticas narrativas conocidas: ponen por escrito lo que se descubrió para que no se pierda y se pueda volver a leer (White y Epston, 1990; Morgan, 2000). Un certificado tiene más peso cuando lo otorga alguien que fue testigo del cambio; por eso aquí lo revisa y lo firma tu terapeuta.</p><p>Externalizar no quita responsabilidad. Si el problema incluye lastimar a otras personas, lo que se pone fuera son las ideas y costumbres que sostienen esa conducta, no la responsabilidad por lo que se hizo (Jenkins, 1990).</p><p>La práctica narrativa se ha estudiado sobre todo con estudios cualitativos y con pocos ensayos controlados. Esta hoja está pensada como complemento de la sesión, no como tratamiento por sí sola.</p></div></details><div class="caso"><span class="tag">Caso del ejemplo</span><p>Los ejemplos siguen el caso de alguien a quien el miedo a equivocarse le ha quitado mucho: no se anima a presentar su trabajo ni a opinar en reuniones.</p></div></section>
-  <section class="paso" data-num="1" data-rotulo="Nombrarlo" data-titulo="Si el problema tuviera un nombre…"><div class="margen"><span class="num">1</span><span class="rotulo">Nombrarlo</span></div><div class="cuerpo"><h2>Si el problema tuviera un nombre…</h2><div class="bloque"><p class="preg">¿Cómo lo llamarías?</p><p class="ayuda">Un nombre que te suene a ti: «la Prisa», «el Ruido», «la Jueza», «el Miedo a fallar». Ponerle nombre ayuda a verlo como algo que te pasa, no como lo que eres.</p><input type="text" class="linea" data-key="nombre_problema" aria-label="¿Cómo lo llamarías?"><p class="preg">Si lo pudieras describir o dibujar, ¿cómo es?</p><textarea class="campo" data-key="forma" rows="2" style="--rows:2" aria-label="Si lo pudieras describir o dibujar, ¿cómo es?"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>«La Jueza». Tiene voz de maestra estricta y siempre está mirando por encima de mi hombro.</p></div></div></div></section><section class="paso" data-num="2" data-rotulo="Sus efectos" data-titulo="Lo que el problema te ha quitado"><div class="margen"><span class="num">2</span><span class="rotulo">Sus efectos</span></div><div class="cuerpo"><h2>Lo que el problema te ha quitado</h2><div class="bloque"><p class="preg">¿Qué te ha quitado?</p><div class="chips" role="group" aria-label="¿Qué te ha quitado?" data-key="efectos" data-multi="1"><button type="button" class="chip" data-v="Tranquilidad" aria-pressed="false">Tranquilidad</button><button type="button" class="chip" data-v="Sueño" aria-pressed="false">Sueño</button><button type="button" class="chip" data-v="Relaciones" aria-pressed="false">Relaciones</button><button type="button" class="chip" data-v="Trabajo o escuela" aria-pressed="false">Trabajo o escuela</button><button type="button" class="chip" data-v="Confianza en mí" aria-pressed="false">Confianza en mí</button><button type="button" class="chip" data-v="Tiempo libre" aria-pressed="false">Tiempo libre</button><button type="button" class="chip" data-v="Salud" aria-pressed="false">Salud</button><button type="button" class="chip" data-v="Alegría" aria-pressed="false">Alegría</button></div><div class="otra"><span>Otra:</span><input type="text" class="linea" data-key="efectos_otra" aria-label="Otra"></div><p class="preg">¿Qué te ha hecho creer sobre ti?</p><textarea class="campo" data-key="creencias" rows="2" style="--rows:2" aria-label="¿Qué te ha hecho creer sobre ti?"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>Tranquilidad · Trabajo · Confianza en mí · Me ha hecho creer que soy un fraude y que tarde o temprano se van a dar cuenta.</p></div></div></div></section><section class="paso" data-num="3" data-rotulo="Sus trucos" data-titulo="¿Cómo te convence?"><div class="margen"><span class="num">3</span><span class="rotulo">Sus trucos</span></div><div class="cuerpo"><h2>¿Cómo te convence?</h2><div class="bloque"><p class="ayuda">¿Qué te dice? ¿Cuándo aparece con más fuerza? ¿A quién o a qué se parece su voz?</p><textarea class="campo" data-key="tacticas" rows="3" style="--rows:3" aria-label="Respuesta"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>Aparece justo antes de entregar algo o de hablar en una reunión. Me dice que todos van a notar mis errores.</p></div></div></div></section><section class="paso" data-num="4" data-rotulo="Cuando no ganó" data-titulo="Los momentos que la historia del problema deja fuera"><div class="margen"><span class="num">4</span><span class="rotulo">Cuando no ganó</span></div><div class="cuerpo"><h2>Los momentos que la historia del problema deja fuera</h2><div class="bloque"><p class="preg">Cuenta una vez, aunque sea pequeña, en que el problema quiso ganar y no lo dejaste.</p><textarea class="campo" data-key="excepcion" rows="3" style="--rows:3" aria-label="Cuenta una vez, aunque sea pequeña, en que el problema quiso ganar y no lo dejaste."></textarea><p class="preg">¿Qué hiciste? ¿Qué te ayudó?</p><textarea class="campo" data-key="como" rows="2" style="--rows:2" aria-label="¿Qué hiciste? ¿Qué te ayudó?"></textarea><p class="preg">¿Qué dice ese momento de lo que te importa o de lo que eres capaz?</p><textarea class="campo" data-key="identidad" rows="2" style="--rows:2" aria-label="¿Qué dice ese momento de lo que te importa o de lo que eres capaz?"></textarea><p class="preg">¿Quién no se sorprendería de saber que hiciste eso?</p><input type="text" class="linea" data-key="testigo" aria-label="¿Quién no se sorprendería de saber que hiciste eso?"><div class="ejemplo"><span class="tag">Ejemplo</span><p>El mes pasado presenté mi propuesta en la reunión aunque me temblaba la voz · Practiqué en voz alta la noche anterior · Que me importa hacer bien las cosas, pero también puedo confiar en mí · Mi abuela.</p></div></div></div></section><section class="paso" data-num="5" data-rotulo="Tu documento" data-titulo="Ponlo por escrito"><div class="margen"><span class="num">5</span><span class="rotulo">Tu documento</span></div><div class="cuerpo"><h2>Ponlo por escrito</h2><p class="intro">Elige el documento y presiona «Armar mi documento». La carta es tuya: la hoja propone un borrador con tus respuestas, y puedes cambiar todo lo que no suene a ti. El certificado lo otorga tu terapeuta: la hoja arma tu solicitud para que se la envíes.</p><div class="bloque"><p class="preg">¿Qué documento quieres?</p><div class="chips" role="group" aria-label="¿Qué documento quieres?" data-key="tipo_doc"><button type="button" class="chip" data-v="Carta al problema" aria-pressed="false">Carta al problema</button><button type="button" class="chip" data-v="Certificado (lo otorga tu terapeuta)" aria-pressed="false">Certificado (lo otorga tu terapeuta)</button></div><p class="preg">Tu nombre, para firmar</p><input type="text" class="linea" data-key="mi_nombre" aria-label="Tu nombre, para firmar"></div><div class="bloque"><div class="bosq"><div class="bosq-head"><p class="bosq-tit">Mi documento</p><button type="button" class="btn" id="btnArmar">Armar mi documento</button><button type="button" class="btn btn--ghost" id="btnCopiar">Copiar</button></div><div class="producto-vista" id="prodVista" aria-live="polite"></div><p class="prod-acciones"><button type="button" class="btn btn--ghost btn--sm" id="btnSoloProducto">Guardar solo el documento en PDF</button></p><div class="bosq-confirm" id="bosqConfirm"><span>Ya tienes un texto escrito aquí. ¿Lo reemplazo?</span><button type="button" class="btn btn--sm" id="bosqSi">Sí, reemplazar</button><button type="button" class="btn btn--ghost btn--sm" id="bosqNo">No, déjalo</button></div><textarea class="campo" id="bosquejo" data-key="bosquejo" rows="8" style="--rows:8" aria-label="Mi documento"></textarea><p class="bosq-msg" id="bosqMsg" aria-live="polite"></p><div class="bosq-ajustes" id="bosqAjustes" aria-live="polite"></div></div><div class="ejemplo"><span class="tag">Ejemplo</span><p>«Querida Jueza: llevas tiempo en mi vida. Me has quitado tranquilidad y confianza en mí… Pero no siempre ganas. El mes pasado presenté mi propuesta aunque me temblaba la voz…»</p></div></div></div></section>
+  <section class="paso" data-num="1" data-rotulo="Nombrarlo" data-titulo="Si el problema tuviera un nombre…"><div class="margen"><span class="num">1</span><span class="rotulo">Nombrarlo</span></div><div class="cuerpo"><h2>Si el problema tuviera un nombre…</h2><div class="bloque"><p class="preg">¿Cómo lo llamarías?</p><p class="ayuda">Un nombre que te suene a ti: «la Prisa», «el Ruido», «la Jueza», «el Miedo a fallar». Ponerle nombre ayuda a verlo como algo que te pasa, no como lo que eres. El problema no es una persona: si pensaste en alguien, nombra lo que pasa entre ustedes, por ejemplo «la Pelea de siempre».</p><input type="text" class="linea" data-key="nombre_problema" aria-label="¿Cómo lo llamarías?"><p class="preg">Si lo pudieras describir o dibujar, ¿cómo es?</p><textarea class="campo" data-key="forma" rows="2" style="--rows:2" aria-label="Si lo pudieras describir o dibujar, ¿cómo es?"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>«La Jueza». Tiene voz de maestra estricta y siempre está mirando por encima de mi hombro.</p></div></div></div></section><section class="paso" data-num="2" data-rotulo="Sus efectos" data-titulo="Lo que el problema te ha quitado"><div class="margen"><span class="num">2</span><span class="rotulo">Sus efectos</span></div><div class="cuerpo"><h2>Lo que el problema te ha quitado</h2><div class="bloque"><p class="preg">¿Qué te ha quitado?</p><div class="chips" role="group" aria-label="¿Qué te ha quitado?" data-key="efectos" data-multi="1"><button type="button" class="chip" data-v="Tranquilidad" aria-pressed="false">Tranquilidad</button><button type="button" class="chip" data-v="Sueño" aria-pressed="false">Sueño</button><button type="button" class="chip" data-v="Relaciones" aria-pressed="false">Relaciones</button><button type="button" class="chip" data-v="Trabajo o escuela" aria-pressed="false">Trabajo o escuela</button><button type="button" class="chip" data-v="Confianza en mí" aria-pressed="false">Confianza en mí</button><button type="button" class="chip" data-v="Tiempo libre" aria-pressed="false">Tiempo libre</button><button type="button" class="chip" data-v="Salud" aria-pressed="false">Salud</button><button type="button" class="chip" data-v="Alegría" aria-pressed="false">Alegría</button></div><div class="otra"><span>Otra:</span><input type="text" class="linea" data-key="efectos_otra" aria-label="Otra"></div><p class="preg">¿Qué te ha hecho creer sobre ti?</p><textarea class="campo" data-key="creencias" rows="2" style="--rows:2" aria-label="¿Qué te ha hecho creer sobre ti?"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>Tranquilidad · Trabajo · Confianza en mí · Me ha hecho creer que soy un fraude y que tarde o temprano se van a dar cuenta.</p></div></div></div></section><section class="paso" data-num="3" data-rotulo="Sus trucos" data-titulo="¿Cómo te convence?"><div class="margen"><span class="num">3</span><span class="rotulo">Sus trucos</span></div><div class="cuerpo"><h2>¿Cómo te convence?</h2><div class="bloque"><p class="ayuda">¿Qué te dice? ¿Cuándo aparece con más fuerza? ¿A quién o a qué se parece su voz?</p><textarea class="campo" data-key="tacticas" rows="3" style="--rows:3" aria-label="Respuesta"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>Aparece justo antes de entregar algo o de hablar en una reunión. Me dice que todos van a notar mis errores.</p></div></div></div></section><section class="paso" data-num="4" data-rotulo="Cuando no ganó" data-titulo="Los momentos que la historia del problema deja fuera"><div class="margen"><span class="num">4</span><span class="rotulo">Cuando no ganó</span></div><div class="cuerpo"><h2>Los momentos que la historia del problema deja fuera</h2><div class="bloque"><p class="preg">Cuenta una vez, aunque sea pequeña, en que el problema quiso ganar y no lo dejaste.</p><textarea class="campo" data-key="excepcion" rows="3" style="--rows:3" aria-label="Cuenta una vez, aunque sea pequeña, en que el problema quiso ganar y no lo dejaste."></textarea><p class="preg">¿Qué hiciste? ¿Qué te ayudó?</p><textarea class="campo" data-key="como" rows="2" style="--rows:2" aria-label="¿Qué hiciste? ¿Qué te ayudó?"></textarea><p class="preg">¿Qué dice ese momento de lo que te importa o de lo que eres capaz?</p><textarea class="campo" data-key="identidad" rows="2" style="--rows:2" aria-label="¿Qué dice ese momento de lo que te importa o de lo que eres capaz?"></textarea><p class="preg">¿Quién no se sorprendería de saber que hiciste eso?</p><input type="text" class="linea" data-key="testigo" aria-label="¿Quién no se sorprendería de saber que hiciste eso?"><div class="ejemplo"><span class="tag">Ejemplo</span><p>El mes pasado presenté mi propuesta en la reunión aunque me temblaba la voz · Practiqué en voz alta la noche anterior · Que me importa hacer bien las cosas, pero también puedo confiar en mí · Mi abuela.</p></div></div></div></section><section class="paso" data-num="5" data-rotulo="Tu documento" data-titulo="Ponlo por escrito"><div class="margen"><span class="num">5</span><span class="rotulo">Tu documento</span></div><div class="cuerpo"><h2>Ponlo por escrito</h2><p class="intro">Elige el documento y presiona «Armar mi documento». La carta es tuya: la hoja propone un borrador con tus respuestas, y puedes cambiar todo lo que no suene a ti. El certificado lo otorga tu terapeuta: la hoja arma tu solicitud para que se la envíes.</p><div class="bloque"><p class="preg">¿Qué documento quieres?</p><div class="chips" role="group" aria-label="¿Qué documento quieres?" data-key="tipo_doc"><button type="button" class="chip" data-v="Carta al problema" aria-pressed="false">Carta al problema</button><button type="button" class="chip" data-v="Certificado (lo otorga tu terapeuta)" aria-pressed="false">Certificado (lo otorga tu terapeuta)</button></div><p class="preg">Tu nombre, para firmar</p><input type="text" class="linea" data-key="mi_nombre" aria-label="Tu nombre, para firmar"></div><div class="bloque"><div class="bosq"><div class="bosq-head"><p class="bosq-tit">Mi documento</p><button type="button" class="btn" id="btnArmar">Armar mi documento</button><button type="button" class="btn btn--ghost" id="btnCopiar">Copiar</button></div><div class="producto-vista" id="prodVista" aria-live="polite"></div><p class="prod-acciones"><button type="button" class="btn btn--ghost btn--sm" id="btnSoloProducto">Guardar solo el documento en PDF</button></p><div class="bosq-confirm" id="bosqConfirm"><span>Ya tienes un texto escrito aquí. ¿Lo reemplazo?</span><button type="button" class="btn btn--sm" id="bosqSi">Sí, reemplazar</button><button type="button" class="btn btn--ghost btn--sm" id="bosqNo">No, déjalo</button></div><textarea class="campo" id="bosquejo" data-key="bosquejo" rows="8" style="--rows:8" aria-label="Mi documento"></textarea><p class="bosq-msg" id="bosqMsg" aria-live="polite"></p><div class="bosq-ajustes" id="bosqAjustes" aria-live="polite"></div></div><div class="ejemplo"><span class="tag">Ejemplo</span><p>«Querida Jueza: llevas tiempo en mi vida. Me has quitado tranquilidad y confianza en mí… Pero no siempre ganas. El mes pasado presenté mi propuesta aunque me temblaba la voz…»</p></div></div></div></section>
   <details class="despl refs" id="refs"><summary><span class="refs-tit">Referencias</span><span class="despl-btn"><span class="ver">Ver referencias (4)</span><span class="ocultar">Ocultar referencias</span></span></summary><ul><li>White, M. y Epston, D. (1990). <i>Narrative means to therapeutic ends</i>. W. W. Norton.</li><li>White, M. (2007). <i>Maps of narrative practice</i>. W. W. Norton.</li><li>Morgan, A. (2000). <i>What is narrative therapy? An easy-to-read introduction</i>. Dulwich Centre Publications.</li><li>Jenkins, A. (1990). <i>Invitations to responsibility: The therapeutic engagement of men who are violent and abusive</i>. Dulwich Centre Publications.</li></ul></details>
-  <footer class="pie">Material de trabajo en psicoterapia · Jesús Valenzuela · Tijuana, Baja California</footer>
+  <footer class="pie">Jesús Valenzuela, psicoterapeuta · Tijuana, Baja California · Material de trabajo en psicoterapia; no sustituye las sesiones.</footer>
 </template>
 <template id="tpl-intermedio">
   <section class="apertura">
@@ -581,9 +662,9 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
   <section class="entrada"><p class="entrada-tit">Antes de empezar</p><p class="lead">Hay problemas que se meten tanto en la vida que terminan pareciendo parte de uno: «soy así», «siempre me pasa», «no tengo remedio». Y cuando el problema se confunde contigo, cuesta ver las veces en que no ganó.</p><p>Aquí vas a hacer algo distinto: ponerle nombre al problema, mirarlo desde fuera, ver lo que te ha quitado y rescatar los momentos en que tú tuviste la última palabra. Al final, la hoja arma una carta con lo que descubriste, o una solicitud para que tu terapeuta te otorgue un certificado.</p></section>
   <section class="aviso-seg" role="note"><p><b>Esta hoja acompaña el trabajo con tu terapeuta; no lo sustituye.</b> Si el problema tiene que ver con violencia que tú ejerces, con algo muy doloroso que te pasó o con pensamientos de hacerte daño, hazla en sesión y no a solas. Si estás en peligro o piensas en hacerte daño, llama al 911 o a la Línea de la Vida: 800 911 2000, gratis y a cualquier hora.</p></section>
   <section class="marco"><details class="despl marco-bloque"><summary><span class="marco-tit">Por qué funciona</span><span class="despl-btn"><span class="ver">Leer</span><span class="ocultar">Ocultar</span></span></summary><div class="marco-txt"><p>La terapia narrativa parte de una idea sencilla: la persona no es el problema; el problema es el problema (White y Epston, 1990). Ponerle nombre y hablar de él como algo externo, con sus efectos y sus trucos, abre espacio para mirarlo desde fuera y decidir qué lugar quieres darle.</p><p>Las historias dominantes dejan fuera momentos que no encajan con ellas: veces en que el problema quiso ganar y no lo logró. Rescatar esos momentos y entender qué dicen de lo que te importa ayuda a engrosar una historia distinta (White, 2007).</p><p>Las cartas y los certificados son prácticas narrativas conocidas: ponen por escrito lo que se descubrió para que no se pierda y se pueda volver a leer (White y Epston, 1990; Morgan, 2000). Un certificado tiene más peso cuando lo otorga alguien que fue testigo del cambio; por eso aquí lo revisa y lo firma tu terapeuta.</p><p>Externalizar no quita responsabilidad. Si el problema incluye lastimar a otras personas, lo que se pone fuera son las ideas y costumbres que sostienen esa conducta, no la responsabilidad por lo que se hizo (Jenkins, 1990).</p><p>La práctica narrativa se ha estudiado sobre todo con estudios cualitativos y con pocos ensayos controlados. Esta hoja está pensada como complemento de la sesión, no como tratamiento por sí sola.</p><p>La versión intermedia agrega tres movimientos descritos por Michael White: preguntar de qué ideas de la familia o la sociedad se alimenta el problema, tomar postura frente a sus efectos y explicar por qué, e invitar a tu historia a personas que te conocen bien (White, 2007).</p></div></details><div class="caso"><span class="tag">Caso del ejemplo</span><p>Los ejemplos siguen el caso de alguien a quien el miedo a equivocarse le ha quitado mucho: no se anima a presentar su trabajo ni a opinar en reuniones.</p></div></section>
-  <section class="paso" data-num="1" data-rotulo="Nombrarlo" data-titulo="Si el problema tuviera un nombre…"><div class="margen"><span class="num">1</span><span class="rotulo">Nombrarlo</span></div><div class="cuerpo"><h2>Si el problema tuviera un nombre…</h2><div class="bloque"><p class="preg">¿Cómo lo llamarías?</p><p class="ayuda">Un nombre que te suene a ti: «la Prisa», «el Ruido», «la Jueza», «el Miedo a fallar». Ponerle nombre ayuda a verlo como algo que te pasa, no como lo que eres.</p><input type="text" class="linea" data-key="nombre_problema" aria-label="¿Cómo lo llamarías?"><p class="preg">Si lo pudieras describir o dibujar, ¿cómo es?</p><textarea class="campo" data-key="forma" rows="2" style="--rows:2" aria-label="Si lo pudieras describir o dibujar, ¿cómo es?"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>«La Jueza». Tiene voz de maestra estricta y siempre está mirando por encima de mi hombro.</p></div></div></div></section><section class="paso" data-num="2" data-rotulo="Sus efectos" data-titulo="Lo que el problema te ha quitado"><div class="margen"><span class="num">2</span><span class="rotulo">Sus efectos</span></div><div class="cuerpo"><h2>Lo que el problema te ha quitado</h2><div class="bloque"><p class="preg">¿Qué te ha quitado?</p><div class="chips" role="group" aria-label="¿Qué te ha quitado?" data-key="efectos" data-multi="1"><button type="button" class="chip" data-v="Tranquilidad" aria-pressed="false">Tranquilidad</button><button type="button" class="chip" data-v="Sueño" aria-pressed="false">Sueño</button><button type="button" class="chip" data-v="Relaciones" aria-pressed="false">Relaciones</button><button type="button" class="chip" data-v="Trabajo o escuela" aria-pressed="false">Trabajo o escuela</button><button type="button" class="chip" data-v="Confianza en mí" aria-pressed="false">Confianza en mí</button><button type="button" class="chip" data-v="Tiempo libre" aria-pressed="false">Tiempo libre</button><button type="button" class="chip" data-v="Salud" aria-pressed="false">Salud</button><button type="button" class="chip" data-v="Alegría" aria-pressed="false">Alegría</button></div><div class="otra"><span>Otra:</span><input type="text" class="linea" data-key="efectos_otra" aria-label="Otra"></div><p class="preg">¿Qué te ha hecho creer sobre ti?</p><textarea class="campo" data-key="creencias" rows="2" style="--rows:2" aria-label="¿Qué te ha hecho creer sobre ti?"></textarea><p class="preg">¿Cuánto espacio ocupa hoy en tu vida?</p><div class="escala" role="group" aria-label="¿Cuánto espacio ocupa hoy en tu vida?" data-key="espacio" data-suf=""><div class="escala-btns"><button type="button" data-v="0" aria-pressed="false" aria-label="0">0</button><button type="button" data-v="1" aria-pressed="false" aria-label="1">1</button><button type="button" data-v="2" aria-pressed="false" aria-label="2">2</button><button type="button" data-v="3" aria-pressed="false" aria-label="3">3</button><button type="button" data-v="4" aria-pressed="false" aria-label="4">4</button><button type="button" data-v="5" aria-pressed="false" aria-label="5">5</button><button type="button" data-v="6" aria-pressed="false" aria-label="6">6</button><button type="button" data-v="7" aria-pressed="false" aria-label="7">7</button><button type="button" data-v="8" aria-pressed="false" aria-label="8">8</button><button type="button" data-v="9" aria-pressed="false" aria-label="9">9</button><button type="button" data-v="10" aria-pressed="false" aria-label="10">10</button></div><div class="escala-lbl"><span>0 · nada</span><span>todo · 10</span></div></div><div class="ejemplo"><span class="tag">Ejemplo</span><p>Tranquilidad · Trabajo · Confianza en mí · Me ha hecho creer que soy un fraude y que tarde o temprano se van a dar cuenta.</p></div></div></div></section><section class="paso" data-num="3" data-rotulo="Sus trucos" data-titulo="¿Cómo te convence?"><div class="margen"><span class="num">3</span><span class="rotulo">Sus trucos</span></div><div class="cuerpo"><h2>¿Cómo te convence?</h2><div class="bloque"><p class="ayuda">¿Qué te dice? ¿Cuándo aparece con más fuerza? ¿A quién o a qué se parece su voz?</p><textarea class="campo" data-key="tacticas" rows="3" style="--rows:3" aria-label="Respuesta"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>Aparece justo antes de entregar algo o de hablar en una reunión. Me dice que todos van a notar mis errores.</p></div></div></div></section><section class="paso" data-num="4" data-rotulo="Su historia" data-titulo="¿De dónde viene?"><div class="margen"><span class="num">4</span><span class="rotulo">Su historia</span></div><div class="cuerpo"><h2>¿De dónde viene?</h2><div class="bloque"><p class="preg">¿Desde cuándo está? ¿Qué pasaba en tu vida cuando llegó?</p><textarea class="campo" data-key="historia" rows="2" style="--rows:2" aria-label="¿Desde cuándo está? ¿Qué pasaba en tu vida cuando llegó?"></textarea><p class="preg">¿Qué ideas de tu familia, tu escuela o la sociedad le dan fuerza?</p><textarea class="campo" data-key="discursos" rows="2" style="--rows:2" aria-label="¿Qué ideas de tu familia, tu escuela o la sociedad le dan fuerza?"></textarea><p class="ayuda">Si piensas compartir tu documento con tu familia, decide antes qué partes incluir.</p><div class="ejemplo"><span class="tag">Ejemplo</span><p>Llegó en la secundaria, cuando cambié de escuela y sentía que tenía que demostrar que merecía estar ahí · «Si no eres el mejor, no vales».</p></div></div></div></section><section class="paso" data-num="5" data-rotulo="Tu postura" data-titulo="¿Estás de acuerdo con lo que hace?"><div class="margen"><span class="num">5</span><span class="rotulo">Tu postura</span></div><div class="cuerpo"><h2>¿Estás de acuerdo con lo que hace?</h2><div class="bloque"><p class="preg">Lo que el problema hace en tu vida…</p><div class="chips" role="group" aria-label="Lo que el problema hace en tu vida…" data-key="postura"><button type="button" class="chip" data-v="No está bien" aria-pressed="false">No está bien</button><button type="button" class="chip" data-v="Una mezcla" aria-pressed="false">Una mezcla</button><button type="button" class="chip" data-v="Está bien" aria-pressed="false">Está bien</button></div><p class="preg">¿Por qué? ¿Qué es importante para ti que el problema no respeta?</p><textarea class="campo" data-key="por_que" rows="3" style="--rows:3" aria-label="¿Por qué? ¿Qué es importante para ti que el problema no respeta?"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>No está bien, porque me importa aprender y crear cosas, y la Jueza no me deja intentarlo.</p></div></div></div></section><section class="paso" data-num="6" data-rotulo="Cuando no ganó" data-titulo="Los momentos que la historia del problema deja fuera"><div class="margen"><span class="num">6</span><span class="rotulo">Cuando no ganó</span></div><div class="cuerpo"><h2>Los momentos que la historia del problema deja fuera</h2><div class="bloque"><p class="preg">Cuenta una vez, aunque sea pequeña, en que el problema quiso ganar y no lo dejaste.</p><textarea class="campo" data-key="excepcion" rows="3" style="--rows:3" aria-label="Cuenta una vez, aunque sea pequeña, en que el problema quiso ganar y no lo dejaste."></textarea><p class="preg">¿Qué hiciste? ¿Qué te ayudó?</p><textarea class="campo" data-key="como" rows="2" style="--rows:2" aria-label="¿Qué hiciste? ¿Qué te ayudó?"></textarea><p class="preg">¿Qué dice ese momento de lo que te importa o de lo que eres capaz?</p><textarea class="campo" data-key="identidad" rows="2" style="--rows:2" aria-label="¿Qué dice ese momento de lo que te importa o de lo que eres capaz?"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>El mes pasado presenté mi propuesta en la reunión aunque me temblaba la voz · Practiqué en voz alta la noche anterior · Que me importa hacer bien las cosas, pero también puedo confiar en mí</p></div></div></div></section><section class="paso" data-num="7" data-rotulo="Tu gente" data-titulo="¿Quién forma parte de tu historia?"><div class="margen"><span class="num">7</span><span class="rotulo">Tu gente</span></div><div class="cuerpo"><h2>¿Quién forma parte de tu historia?</h2><div class="bloque"><p class="preg">¿A quién le darías un lugar de honor en tu historia? ¿Qué aportó a tu vida y qué aportaste tú a la suya?</p><textarea class="campo" data-key="club" rows="3" style="--rows:3" aria-label="¿A quién le darías un lugar de honor en tu historia? ¿Qué aportó a tu vida y qué aportaste tú a la suya?"></textarea><p class="preg">¿Cuál sería un primer paso, pequeño, en la dirección de la historia que prefieres?</p><input type="text" class="linea" data-key="siguiente" aria-label="¿Cuál sería un primer paso, pequeño, en la dirección de la historia que prefieres?"><div class="ejemplo"><span class="tag">Ejemplo</span><p>Mi abuela, que me enseñó a terminar lo que empiezo; yo le hice compañía en sus últimos años · Opinar una vez en la próxima reunión.</p></div></div></div></section><section class="paso" data-num="8" data-rotulo="Tu documento" data-titulo="Ponlo por escrito"><div class="margen"><span class="num">8</span><span class="rotulo">Tu documento</span></div><div class="cuerpo"><h2>Ponlo por escrito</h2><p class="intro">Elige el documento y presiona «Armar mi documento». La carta es tuya: la hoja propone un borrador con tus respuestas, y puedes cambiar todo lo que no suene a ti. El certificado lo otorga tu terapeuta: la hoja arma tu solicitud para que se la envíes.</p><div class="bloque"><p class="preg">¿Qué documento quieres?</p><div class="chips" role="group" aria-label="¿Qué documento quieres?" data-key="tipo_doc"><button type="button" class="chip" data-v="Carta al problema" aria-pressed="false">Carta al problema</button><button type="button" class="chip" data-v="Certificado (lo otorga tu terapeuta)" aria-pressed="false">Certificado (lo otorga tu terapeuta)</button></div><p class="preg">Tu nombre, para firmar</p><input type="text" class="linea" data-key="mi_nombre" aria-label="Tu nombre, para firmar"></div><div class="bloque"><div class="bosq"><div class="bosq-head"><p class="bosq-tit">Mi documento</p><button type="button" class="btn" id="btnArmar">Armar mi documento</button><button type="button" class="btn btn--ghost" id="btnCopiar">Copiar</button></div><div class="producto-vista" id="prodVista" aria-live="polite"></div><p class="prod-acciones"><button type="button" class="btn btn--ghost btn--sm" id="btnSoloProducto">Guardar solo el documento en PDF</button></p><div class="bosq-confirm" id="bosqConfirm"><span>Ya tienes un texto escrito aquí. ¿Lo reemplazo?</span><button type="button" class="btn btn--sm" id="bosqSi">Sí, reemplazar</button><button type="button" class="btn btn--ghost btn--sm" id="bosqNo">No, déjalo</button></div><textarea class="campo" id="bosquejo" data-key="bosquejo" rows="8" style="--rows:8" aria-label="Mi documento"></textarea><p class="bosq-msg" id="bosqMsg" aria-live="polite"></p><div class="bosq-ajustes" id="bosqAjustes" aria-live="polite"></div></div><div class="ejemplo"><span class="tag">Ejemplo</span><p>«Querida Jueza: llevas tiempo en mi vida. Me has quitado tranquilidad y confianza en mí… Pero no siempre ganas. El mes pasado presenté mi propuesta aunque me temblaba la voz…»</p></div></div></div></section>
+  <section class="paso" data-num="1" data-rotulo="Nombrarlo" data-titulo="Si el problema tuviera un nombre…"><div class="margen"><span class="num">1</span><span class="rotulo">Nombrarlo</span></div><div class="cuerpo"><h2>Si el problema tuviera un nombre…</h2><div class="bloque"><p class="preg">¿Cómo lo llamarías?</p><p class="ayuda">Un nombre que te suene a ti: «la Prisa», «el Ruido», «la Jueza», «el Miedo a fallar». Ponerle nombre ayuda a verlo como algo que te pasa, no como lo que eres. El problema no es una persona: si pensaste en alguien, nombra lo que pasa entre ustedes, por ejemplo «la Pelea de siempre».</p><input type="text" class="linea" data-key="nombre_problema" aria-label="¿Cómo lo llamarías?"><p class="preg">Si lo pudieras describir o dibujar, ¿cómo es?</p><textarea class="campo" data-key="forma" rows="2" style="--rows:2" aria-label="Si lo pudieras describir o dibujar, ¿cómo es?"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>«La Jueza». Tiene voz de maestra estricta y siempre está mirando por encima de mi hombro.</p></div></div></div></section><section class="paso" data-num="2" data-rotulo="Sus efectos" data-titulo="Lo que el problema te ha quitado"><div class="margen"><span class="num">2</span><span class="rotulo">Sus efectos</span></div><div class="cuerpo"><h2>Lo que el problema te ha quitado</h2><div class="bloque"><p class="preg">¿Qué te ha quitado?</p><div class="chips" role="group" aria-label="¿Qué te ha quitado?" data-key="efectos" data-multi="1"><button type="button" class="chip" data-v="Tranquilidad" aria-pressed="false">Tranquilidad</button><button type="button" class="chip" data-v="Sueño" aria-pressed="false">Sueño</button><button type="button" class="chip" data-v="Relaciones" aria-pressed="false">Relaciones</button><button type="button" class="chip" data-v="Trabajo o escuela" aria-pressed="false">Trabajo o escuela</button><button type="button" class="chip" data-v="Confianza en mí" aria-pressed="false">Confianza en mí</button><button type="button" class="chip" data-v="Tiempo libre" aria-pressed="false">Tiempo libre</button><button type="button" class="chip" data-v="Salud" aria-pressed="false">Salud</button><button type="button" class="chip" data-v="Alegría" aria-pressed="false">Alegría</button></div><div class="otra"><span>Otra:</span><input type="text" class="linea" data-key="efectos_otra" aria-label="Otra"></div><p class="preg">¿Qué te ha hecho creer sobre ti?</p><textarea class="campo" data-key="creencias" rows="2" style="--rows:2" aria-label="¿Qué te ha hecho creer sobre ti?"></textarea><p class="preg">¿Cuánto espacio ocupa hoy en tu vida?</p><div class="escala" role="group" aria-label="¿Cuánto espacio ocupa hoy en tu vida?" data-key="espacio" data-suf=""><div class="escala-btns"><button type="button" data-v="0" aria-pressed="false" aria-label="0">0</button><button type="button" data-v="1" aria-pressed="false" aria-label="1">1</button><button type="button" data-v="2" aria-pressed="false" aria-label="2">2</button><button type="button" data-v="3" aria-pressed="false" aria-label="3">3</button><button type="button" data-v="4" aria-pressed="false" aria-label="4">4</button><button type="button" data-v="5" aria-pressed="false" aria-label="5">5</button><button type="button" data-v="6" aria-pressed="false" aria-label="6">6</button><button type="button" data-v="7" aria-pressed="false" aria-label="7">7</button><button type="button" data-v="8" aria-pressed="false" aria-label="8">8</button><button type="button" data-v="9" aria-pressed="false" aria-label="9">9</button><button type="button" data-v="10" aria-pressed="false" aria-label="10">10</button></div><div class="escala-lbl"><span>0 · nada</span><span>todo · 10</span></div></div><div class="ejemplo"><span class="tag">Ejemplo</span><p>Tranquilidad · Trabajo · Confianza en mí · Me ha hecho creer que soy un fraude y que tarde o temprano se van a dar cuenta.</p></div></div></div></section><section class="paso" data-num="3" data-rotulo="Sus trucos" data-titulo="¿Cómo te convence?"><div class="margen"><span class="num">3</span><span class="rotulo">Sus trucos</span></div><div class="cuerpo"><h2>¿Cómo te convence?</h2><div class="bloque"><p class="ayuda">¿Qué te dice? ¿Cuándo aparece con más fuerza? ¿A quién o a qué se parece su voz?</p><textarea class="campo" data-key="tacticas" rows="3" style="--rows:3" aria-label="Respuesta"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>Aparece justo antes de entregar algo o de hablar en una reunión. Me dice que todos van a notar mis errores.</p></div></div></div></section><section class="paso" data-num="4" data-rotulo="Su historia" data-titulo="¿De dónde viene?"><div class="margen"><span class="num">4</span><span class="rotulo">Su historia</span></div><div class="cuerpo"><h2>¿De dónde viene?</h2><div class="bloque"><p class="preg">¿Desde cuándo está? ¿Qué pasaba en tu vida cuando llegó?</p><textarea class="campo" data-key="historia" rows="2" style="--rows:2" aria-label="¿Desde cuándo está? ¿Qué pasaba en tu vida cuando llegó?"></textarea><p class="preg">¿Qué ideas de tu familia, tu escuela o la sociedad le dan fuerza?</p><textarea class="campo" data-key="discursos" rows="2" style="--rows:2" aria-label="¿Qué ideas de tu familia, tu escuela o la sociedad le dan fuerza?"></textarea><p class="ayuda">Si piensas compartir tu documento con tu familia, decide antes qué partes incluir.</p><div class="ejemplo"><span class="tag">Ejemplo</span><p>Llegó en la secundaria, cuando cambié de escuela y sentía que tenía que demostrar que merecía estar ahí · «Si no eres el mejor, no vales».</p></div></div></div></section><section class="paso" data-num="5" data-rotulo="Tu postura" data-titulo="¿Estás de acuerdo con lo que hace?"><div class="margen"><span class="num">5</span><span class="rotulo">Tu postura</span></div><div class="cuerpo"><h2>¿Estás de acuerdo con lo que hace?</h2><div class="bloque"><p class="preg">Lo que el problema hace en tu vida…</p><div class="chips" role="group" aria-label="Lo que el problema hace en tu vida…" data-key="postura"><button type="button" class="chip" data-v="No está bien" aria-pressed="false">No está bien</button><button type="button" class="chip" data-v="Una mezcla" aria-pressed="false">Una mezcla</button><button type="button" class="chip" data-v="Está bien" aria-pressed="false">Está bien</button></div><p class="preg">¿Por qué? ¿Qué es importante para ti que el problema no respeta?</p><textarea class="campo" data-key="por_que" rows="3" style="--rows:3" aria-label="¿Por qué? ¿Qué es importante para ti que el problema no respeta?"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>No está bien, porque me importa aprender y crear cosas, y la Jueza no me deja intentarlo.</p></div></div></div></section><section class="paso" data-num="6" data-rotulo="Cuando no ganó" data-titulo="Los momentos que la historia del problema deja fuera"><div class="margen"><span class="num">6</span><span class="rotulo">Cuando no ganó</span></div><div class="cuerpo"><h2>Los momentos que la historia del problema deja fuera</h2><div class="bloque"><p class="preg">Cuenta una vez, aunque sea pequeña, en que el problema quiso ganar y no lo dejaste.</p><textarea class="campo" data-key="excepcion" rows="3" style="--rows:3" aria-label="Cuenta una vez, aunque sea pequeña, en que el problema quiso ganar y no lo dejaste."></textarea><p class="preg">¿Qué hiciste? ¿Qué te ayudó?</p><textarea class="campo" data-key="como" rows="2" style="--rows:2" aria-label="¿Qué hiciste? ¿Qué te ayudó?"></textarea><p class="preg">¿Qué dice ese momento de lo que te importa o de lo que eres capaz?</p><textarea class="campo" data-key="identidad" rows="2" style="--rows:2" aria-label="¿Qué dice ese momento de lo que te importa o de lo que eres capaz?"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>El mes pasado presenté mi propuesta en la reunión aunque me temblaba la voz · Practiqué en voz alta la noche anterior · Que me importa hacer bien las cosas, pero también puedo confiar en mí</p></div></div></div></section><section class="paso" data-num="7" data-rotulo="Tu gente" data-titulo="¿Quién forma parte de tu historia?"><div class="margen"><span class="num">7</span><span class="rotulo">Tu gente</span></div><div class="cuerpo"><h2>¿Quién forma parte de tu historia?</h2><div class="bloque"><p class="preg">¿A quién le darías un lugar de honor en tu historia? ¿Qué aportó a tu vida y qué aportaste tú a la suya?</p><textarea class="campo" data-key="club" rows="3" style="--rows:3" aria-label="¿A quién le darías un lugar de honor en tu historia? ¿Qué aportó a tu vida y qué aportaste tú a la suya?"></textarea><p class="preg">¿Cuál sería un primer paso, pequeño, en la dirección de la historia que prefieres?</p><input type="text" class="linea" data-key="siguiente" aria-label="¿Cuál sería un primer paso, pequeño, en la dirección de la historia que prefieres?"><div class="ejemplo"><span class="tag">Ejemplo</span><p>Mi abuela, que me enseñó a terminar lo que empiezo; yo le hice compañía en sus últimos años · Opinar una vez en la próxima reunión.</p></div></div></div></section><section class="paso" data-num="8" data-rotulo="Tu documento" data-titulo="Ponlo por escrito"><div class="margen"><span class="num">8</span><span class="rotulo">Tu documento</span></div><div class="cuerpo"><h2>Ponlo por escrito</h2><p class="intro">Elige el documento y presiona «Armar mi documento». La carta es tuya: la hoja propone un borrador con tus respuestas, y puedes cambiar todo lo que no suene a ti. El certificado lo otorga tu terapeuta: la hoja arma tu solicitud para que se la envíes.</p><div class="bloque"><p class="preg">¿Qué documento quieres?</p><div class="chips" role="group" aria-label="¿Qué documento quieres?" data-key="tipo_doc"><button type="button" class="chip" data-v="Carta al problema" aria-pressed="false">Carta al problema</button><button type="button" class="chip" data-v="Certificado (lo otorga tu terapeuta)" aria-pressed="false">Certificado (lo otorga tu terapeuta)</button></div><p class="preg">Tu nombre, para firmar</p><input type="text" class="linea" data-key="mi_nombre" aria-label="Tu nombre, para firmar"></div><div class="bloque"><div class="bosq"><div class="bosq-head"><p class="bosq-tit">Mi documento</p><button type="button" class="btn" id="btnArmar">Armar mi documento</button><button type="button" class="btn btn--ghost" id="btnCopiar">Copiar</button></div><div class="producto-vista" id="prodVista" aria-live="polite"></div><p class="prod-acciones"><button type="button" class="btn btn--ghost btn--sm" id="btnSoloProducto">Guardar solo el documento en PDF</button></p><div class="bosq-confirm" id="bosqConfirm"><span>Ya tienes un texto escrito aquí. ¿Lo reemplazo?</span><button type="button" class="btn btn--sm" id="bosqSi">Sí, reemplazar</button><button type="button" class="btn btn--ghost btn--sm" id="bosqNo">No, déjalo</button></div><textarea class="campo" id="bosquejo" data-key="bosquejo" rows="8" style="--rows:8" aria-label="Mi documento"></textarea><p class="bosq-msg" id="bosqMsg" aria-live="polite"></p><div class="bosq-ajustes" id="bosqAjustes" aria-live="polite"></div></div><div class="ejemplo"><span class="tag">Ejemplo</span><p>«Querida Jueza: llevas tiempo en mi vida. Me has quitado tranquilidad y confianza en mí… Pero no siempre ganas. El mes pasado presenté mi propuesta aunque me temblaba la voz…»</p></div></div></div></section>
   <details class="despl refs" id="refs"><summary><span class="refs-tit">Referencias</span><span class="despl-btn"><span class="ver">Ver referencias (4)</span><span class="ocultar">Ocultar referencias</span></span></summary><ul><li>White, M. y Epston, D. (1990). <i>Narrative means to therapeutic ends</i>. W. W. Norton.</li><li>White, M. (2007). <i>Maps of narrative practice</i>. W. W. Norton.</li><li>Morgan, A. (2000). <i>What is narrative therapy? An easy-to-read introduction</i>. Dulwich Centre Publications.</li><li>Jenkins, A. (1990). <i>Invitations to responsibility: The therapeutic engagement of men who are violent and abusive</i>. Dulwich Centre Publications.</li></ul></details>
-  <footer class="pie">Material de trabajo en psicoterapia · Jesús Valenzuela · Tijuana, Baja California</footer>
+  <footer class="pie">Jesús Valenzuela, psicoterapeuta · Tijuana, Baja California · Material de trabajo en psicoterapia; no sustituye las sesiones.</footer>
 </template>
 <script>
 (function(){
@@ -652,7 +733,9 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
         var i = arr.indexOf(v); if (i > -1) arr.splice(i, 1); else arr.push(v);
         state[k] = arr;
       } else { state[k] = state[k] === v ? '' : v; }
-      applyChips(g); save(); return;
+      applyChips(g); save(); if (HOOKS[LEVEL]) HOOKS[LEVEL]();
+      if ((k === 'a_salvo' && state[k] === 'Sí') || /hacerme daño/.test(state[k] || '')) ayudaAqui(g); else quitaAyuda(g);
+      return;
     }
     var sb = e.target.closest('.escala-btns button');
     if (sb){
@@ -715,16 +798,224 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
   }
   }
 
+
+  // ---------- Seguridad (compartida)
+  function normSeg(s){
+    return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\bq\b/g, 'que').replace(/\s+/g, ' ');
+  }
+  var VERBO_RIESGO = '(morir(me|se)?|matarme|matarse|suicidarme|suicidarse|quitarme la vida|quitarse la vida|acabar con mi vida|acabar con su vida|dejar de existir|dejar de vivir|no despertar|hacerme dano|hacerse dano|lastimarme|lastimarse|cortarme|cortarse)';
+  var RIESGO_ALTO = [
+    new RegExp('\\b(quiero|quisiera|prefiero|preferiria|quiere|ganas de|voy a|va a|pienso|pienso en|pensando en|pensado en|planeo|planeando)( [a-z]+){0,2}? ' + VERBO_RIESGO + '\\b'),
+    /\b(ya no|no) (quiero|quiere|tengo ganas de|tiene ganas de|vale la pena)( mas)?( seguir)? (vivir|viviendo|existir|existiendo|estar viv[oa]|estar en este mundo|despertar|la vida)\b/,
+    /\b(me|se) (voy|va|quiero|quiere|puedo|pienso|vamos)( a)? (matar|hacer dano|quitar la vida|suicidar)\b/,
+    /\b(cansad[oa]|hart[oa]|cansancio) de (vivir|la vida|existir|estar viv[oa])\b/,
+    /\bestar muert[oa]\b|\best(oy|uviera) mejor muert[oa]\b|\bmejor muert[oa]\b|\bme quiero matar\b/,
+    /\bojala (ya )?(no (despert|amanec|hubiera nacido|existi)|me (muera|muriera|pase algo|pasara algo))[a-z]*/,
+    /\bno (merezco|deberia|debo) (seguir )?(vivir|viviendo|estar viv[oa]|existir)\b|\bno deberia haber nacido\b/,
+    /\bmejor (no estar|si no estuviera|si me (muero|muriera)|no existir|no haber nacido|me muero)\b/,
+    /\b(ir(me|se)?|salir|fuera) (de|a) (este|otro) mundo\b|\bdescansar para siempre\b|\bdormir(me)? (para siempre|y (ya )?no despertar)\b|\bno despertar(me)?( mas| nunca| manana)\b/,
+    /\bmejor sin mi\b|\bno aguanto( mas)? vivir\b|\bya no quiero nada con la vida\b/,
+    /\bme (corto|estoy cortando|lastimo a proposito|estoy lastimando a proposito)\b/,
+    /\bdespedirme de (ustedes|todos|todas|mi familia|mis hijos|mis papas|este mundo)\b|\bcuando ya no este (aqui|con ustedes|en este mundo)\b/
+  ];
+  var RIESGO_MEDIO = [
+    new RegExp('\\b(pense|pensaba|penso|quise|queria|queriamos|intente|intento|trate|trato|llegue)( [a-z]+){0,3}? ' + VERBO_RIESGO + '\\b'),
+    /\bsuicid[a-z]*\b|\bquitarse la vida\b|\bquitarme la vida\b|\bquiero desaparecer\b|\bya no quiero estar aqui\b/,
+    /\b(soy|he sido|fui|era|siento que soy) (solo |nomas |puro |pura |nada mas )?una? (carga|estorbo)\b/,
+    /\bsentido (a|de) (nada|la vida|vivir|seguir|esto|mi vida)\b|\b(nada|la vida|mi vida|vivir)( ya)? no tiene (sentido|caso)\b|\bnada tiene (sentido|caso)\b|\bpara que (vivo|vivir|sigo|seguir)\b/,
+    /\b(ya )?no quiero seguir( (aqui|asi|mas|adelante|con (nada|esto|la vida)))?$|\b(ya )?no quiero seguir (aqui|asi|mas|adelante|con (nada|esto|la vida))\b/,
+    /\b(acabar|terminar) con (todo|esto de una vez)\b|\bque (ya )?(se )?(acabe|termine) todo\b|\bacabar de una vez\b/,
+    /\bsi (me muero|me muriera|me voy|me fuera|no estuviera|no estoy|desaparezco|desapareciera|yo no existiera)\b.*\b(nadie|todos|mejor|alivio|extran[a-z]*|falta|tranquil[a-z]*)\b|\b(nadie|todos)\b.*\bsi (me muero|me muriera|me voy|me fuera|no estuviera|desaparezco|desapareciera)\b/,
+    /\bme (lastime|corte|hice dano|queme|volvi a (cortar|lastimar))( [a-z]+){0,2} (otra vez|de nuevo|a proposito|anoche|brazos?|piernas?|munecas?)\b|\bestoy (cortandome|lastimandome)\b/,
+    /\bno (puedo|aguanto) (mas )?(con la vida|seguir viviendo|vivir)\b|\bquiero (que )?(me trague la tierra|rendirme)\b/,
+    // Red amplia: cualquier mención de muerte, de no existir o de lastimarse detiene la hoja, y con un toque se puede seguir.
+    /\b(morir(me|se|nos)?|me muera|me muriera|muert[oa] en vida|matar(me|se)|me mato|se mata|suicid[a-z]*|aventarme|tirarme|ahorcarme|existir|no haya manana|cortes|cortarme|hacerme dano|lastimarme)\b/,
+    /\b(la|mi) muerte\b(?! de)|\bpensamientos de muerte\b/,
+    /\b(no veo|sin) (ninguna )?salida\b|\bdesapare(zco|ciera|cer)\b(?! (el|la|los|las|tu|mi) )|\bno (regreso|regresara) .*nunca\b|\bno levantarme (nunca|mas)\b|\b(irme|me voy) y no volver\b|\bno creo llegar a\b/,
+    /\bmi vida no (vale|sirve)\b|\bhaber nacido\b|\bya no soy necesari[oa]\b|\bestando muert[oa]\b|\bdespidiendome\b|\bnadie (notaria|se daria cuenta|lo notaria)\b|\bsi yo no (estuviera|existiera)\b|\b(hacer|hacerme) (algo )?a mi mism[oa]\b|\bme (atropellara|pasara algo)\b|\bsi me (tiro|aviento)\b|\bpastillas por si\b/,
+    /\bni de vivir\b|\b(motivos?|razon(es)?|ganas|fuerzas?) (para|de) (vivir|levantarme|seguir viviendo|estar aqui|seguir aqui)\b|\bpara que vivir\b|\bda igual (si )?(vivo|vivir|morir|lo que me pase)\b|\b(no|ya no) me importa (lo que me pase|vivir|morir)\b/,
+    /\b(dejar|deje) de sufrir\b|\badios para siempre\b|\bcuidense mucho\b|\bhar(ia|e|iamos) un favor\b|\b(si|por si) algo me pasa\b|\bcartas? (para|a) mis (hijos|hijas|papas|padres|familia)\b|\bque me (atropell|pase|mate|parta)[a-z]*\b/,
+    /\bya no voy a estar (aqui|para|con ustedes)\b/, /\bme (voy a|quiero) lastimar\b/
+  ];
+  function riesgoSuicida(s){
+    var t = normSeg(s), i, m;
+    if (!t) return null;
+    for (i = 0; i < RIESGO_ALTO.length; i++){
+      m = t.match(RIESGO_ALTO[i]); if (!m) continue;
+      var sig = t.slice(m.index + m[0].length);
+      if (/^ (de|del|de la) (risa|hambre|sueno|ganas|frio|calor|aburrimiento|amor)\b/.test(sig)) continue;
+      if (/^ (de|del|de la) (pena|verguenza|coraje|cansancio)\b/.test(sig)) return 'medio';
+      if (/(vivir|viviendo)$/.test(m[0])){ // «no quiero vivir contigo», «en esa casa»: habla de dónde o con quién vivir
+        if (/^ (contigo|con |en |junt|lejos|cerca)/.test(sig)) continue;
+        if (/^ (aqui|ahi|sol[oa])\b/.test(sig)) return 'medio';
+      }
+      return 'alto';
+    }
+    t = t.replace(/\b(morir(me|se)?|me muera|me muriera) (de|del|de la|por) (risa|hambre|sueno|ganas|frio|calor|aburrimiento|amor|verte|contarte)\b/g, '').replace(/\bmatar(me)? (el tiempo|el hambre)\b/g, '');
+    for (i = 0; i < RIESGO_MEDIO.length; i++) if (RIESGO_MEDIO[i].test(t)) return 'medio';
+    return null;
+  }
+
+  // Amenazas, castigos y control: lo que la persona dice que hará o lo que exige.
+  var AGRESION = /\b(pegar(te|le|les)?|golpear(te|lo|la|le|los|las)?|cachete[a-z]+|bofetada|madre[a-z]+|partir(te|le) (la|su)|ahorcar[a-z]*|matar(te|lo|la|los|las)?|lastimar(te|lo|la|los|las)?|hacer(te|le|les) dano|insultar[a-z]*|humillar[a-z]*|gritar(te|le|les)?|castigar[a-z]*|vengar[a-z]*|encerrar[a-z]*|amenazar[a-z]*|perseguir[a-z]*|(te|le|lo|la|les) (pego|mato|golpeo|grito|insulto|castigo|encierro))\b/;
+  var CASTIGO = [
+    /\b(romper|partir)(te|le)? (la|el) (cara|boca|madre|hocico|hueso)\b|\bquitar(te|le|les)? el apellido\b/,
+    /\b(poner|levantar)(te|le)? (una|la) mano( encima)?\b|\bdonde mas te duele\b|\bolvidate de (tus|los) (hijos|ninos)\b|\bte (arrepientas|arrepentiras)\b|\bno vas a salir\b|\ba la calle\b|\bquitar(te|le)? la (manutencion|pension|casa)\b|\ba la carcel\b|\bdestruir (tu|su)\b|\baventar(te|le)? (lo que|algo|un|una)\b/,
+    /\bdar(te|le|les)? una? (buena )?(cachetada|golpiza|leccion|madriza|paliza|bofetada|nalgada|zape|friega)\b|\bjalar(te|le)?( [a-z]+)? (pelo|cabello|grenas|orejas?|brazo)\b/,
+    /\bte (quedas|vas a quedar|quedaras) sin (ver|tus|los|nada|hijos|casa|dinero)\b|\bque (pierdas|pierda) (tu|su|el) (trabajo|casa)\b/,
+    /\b(dejar|dejo) de (hablar|dirigir)(te|le)?\b(?! (mientras|si |cuando))|\bdinero para (la comida|comer|la renta)\b/,
+    /\b(tirar|aventar|sacar|quemar|vender)(te|le)? (tus|sus) cosas\b|\bdesquitar[a-z]*\b|\bhacer(te|le)? (un escandalo|la vida imposible|pagar|sufrir|llorar)\b|\b(vas|va) a pagar(la|lo|las)?\b/,
+    /\b(me las (vas|van) a pagar|te vas a arrepentir|se va a arrepentir|te arrepentiras|ya veras|vas a ver (lo que|quien|como)|ley del hielo|venganza)\b/,
+    /\b(quitar(te|le|les)?|llevarme|alejar(te|lo|la)?( de)?) (a )?(los|las|tus|sus|mis|el|la|tu|su|al) ?(ninos|ninas|hijos|hijas|nino|nina|hijo|hija|bebe)\b|\bno (vas|va) a (volver a )?ver a (los|las|tus|sus|mis|tu|su)\b/,
+    /\b(quitar|esconder|romper|quemar)(te|le|les)? (el|la|los|las|tu|su|tus|sus) (celular|telefono|dinero|llaves|gasto|papeles|documentos|coche|carro|tarjeta|cosas|ropa)\b/,
+    /\bdejar(te|lo|la|los|le)?( [a-z]+)? (sin (dinero|nada|un peso|gasto|casa|comer|ver)|en la calle)\b/,
+    /\b(revisar|checar|espiar|hackear|vigilar)(te|le)? ?(tu|su|el|tus|sus|los)? ?(celular|telefono|whatsapp|mensajes|redes|correo|ubicacion)\b/,
+    /\b(subir|publicar|difundir)(les?)? (tus|sus|las|los) (fotos|videos|mensajes|conversaciones|audios|secretos)\b|\b(ensenar|mandar|compartir)(les?)? (tus|sus) (fotos|videos|mensajes|conversaciones|audios|secretos)\b|\bexhibir(te|lo|la)\b/,
+    /\b(contar|decir)(le|les|selo)? a (todos|todo el mundo|tu familia|tu jefe|tu trabajo|su familia|su jefe|su trabajo)\b/,
+    /\b(correr|echar|sacar)(te|lo|la|los)?( [a-z]+)? de (la|mi) casa\b|\bque te (corran|despidan)\b/,
+    /\bno (te|le|les) (voy|vuelvo) a (hablar|dirigir la palabra)\b(?! (mientras|si |cuando|hasta que (te|me|deje|baje)))|\bdejar de hablar(te|le)\b/
+  ];
+  // Estas pueden ser amenaza o no: la hoja se detiene a preguntar, pero deja seguir.
+  var POSIBLE = [
+    /\bte (vas a quedar|quedaras|quedas) sol[oa]\b|\bponer(te)? los cuernos\b|\bbuscar(me)? a otr[oa]\b|\benganarte\b/,
+    /\b(contar|decir)(le|les|selo)? a (tu|su|tus|sus) (mama|papa|jefe|amig[a-z]*|hij[a-z]*|espos[a-z]*|herman[a-z]*)\b/,
+    /\bno (te|le) (voy a )?(dar|doy|dare) (mas )?(dinero|el gasto|permiso)\b|\bbloquear(te)? a tus\b|\bignorar(te|lo|la)\b/,
+    /\bpara que (sufra|sufras|aprenda|aprendas|vea|veas|sienta|sientas|te duela|le duela|entienda|entiendas)\b|\bte (corro|dejo sin|hago lo mismo)\b|\ben tu lugar\b|\bhablar mal de\b|\bmigracion\b|\bcobrar(te)? todo\b/,
+    /\b(vas a (ver|sentir|saber|conocer)|te va a (doler|pesar)|atente a las consecuencias)\b/
+  ];
+  var CONTROL_POSIBLE = [
+    /\bno (salgas|trabajes|platiques|hables|convivas|te juntes) (de noche|con)\b|\bte cambies (de ropa|esa ropa|ese|esa)\b|\bcada vez que (salgas|sales)\b|\bdejes (a tus|la universidad|la carrera|el gimnasio)\b|\bensenes tus\b|\bcada hora\b|\bpara revisarlo\b|\bmensajes de (hombres|mujeres)\b|\bte salgas de (ese|el) grupo\b/,
+    /\bcon quien (estas|sales|hablas|vas|andas|estabas)\b|\bcontest(es|ame) (de inmediato|luego luego|siempre|al momento|rapido|en cuanto)\b/,
+    /\bdejes de (hablarle|seguir|escribirle|ver) a\b|\bno (vayas|vuelvas) a (ir|salir|ver)\b/
+  ];
+  var CONTROL = [
+    /\b(borres|elimines|bloquees|cierres|desinstales|quites)( [a-z]+){0,3} (amig[a-z]*|contact[a-z]*|facebook|instagram|insta|whatsapp|redes|cuenta|tiktok|tinder)\b/,
+    /\bno (vayas|salgas|vayan|hagas planes)( [a-z]+){0,5} sin mi\b|\b(renuncies|renunciar) (a tu|al|a su) trabajo\b|\bno uses (esa|ese|esos|la|el)? ?(falda|ropa|escote|maquillaje|vestido|shorts?|blusa)\b/,
+    /\bmand(es|ame|as) ((una|la|tu) )?(foto|video|ubicacion|captura)[a-z]*( [a-z]+){0,4} (donde|con quien|estas|chat|chats|conversacion[a-z]*)\b/,
+    /\b(dejes de|deje de|ya no|no|nunca mas) (le |les |te )?(ver|veas|vea|hablar|hables|hable|salir|salgas|salga|juntar(te)?|juntes|junte|frecuentar|frecuentes|visitar|visites)( [a-z]+){0,4}? (amig[a-z]*|companer[a-z]*|familia|mama|papa|hermana?|hermano|primos?|primas?|nadie)\b/,
+    /\b(mand[a-z]+|compart[a-z]+|pases?|des|digas)( [a-z]+){0,3} (ubicacion|contrasenas?|clave|password)\b/,
+    /\b(ensenes|muestres|dejes ver|dejes revisar|dejes checar)( [a-z]+){0,2} (celular|telefono|mensajes|whatsapp)\b/,
+    /\b(me pidas|me pida|pedirme|pideme) permiso\b|\bno (te )?(vistas|pongas|maquilles|arregles)\b|\bno salgas (sola|solo|sin mi|sin permiso)\b/,
+    /\bdejes (de trabajar|de estudiar|tu trabajo|la escuela|tu escuela)\b/
+  ];
+  function fraseEn(s, t, m){ // devuelve el trozo como lo escribió la persona
+    var o = String(s).replace(/\s+/g, ' '); return o.length === t.length ? o.substr(m.index, m[0].length).trim() : m[0].trim();
+  }
+  function agresion(s){
+    var t = normSeg(s), i, m; if (!t) return null;
+    for (i = 0; i < CASTIGO.length; i++){ m = t.match(CASTIGO[i]); if (m) return { tipo: 'castigo', frase: fraseEn(s, t, m) }; }
+    m = t.match(AGRESION);
+    if (m && !/\b(no|sin|nunca|jamas|deja de|dejar de)( [a-z]+){0,3} ?$/.test(t.slice(Math.max(0, m.index - 28), m.index)) && !/^ (el tiempo|el hambre)/.test(t.slice(m.index + m[0].length)))
+      return { tipo: 'castigo', frase: fraseEn(s, t, m) };
+    return null;
+  }
+  function buscaEn(lista, s, tipo){
+    var t = normSeg(s), i, m; if (!t) return null;
+    for (i = 0; i < lista.length; i++){ m = t.match(lista[i]); if (m) return { tipo: tipo, frase: fraseEn(s, t, m) }; }
+    return null;
+  }
+  function posible(s){ return buscaEn(POSIBLE, s, 'posible'); }
+  function controlPosible(s){ return buscaEn(CONTROL_POSIBLE, s, 'posible'); }
+  function control(s){
+    return buscaEn(CONTROL, s, 'control');
+  }
+  var SUFRIDA = [
+    /\bme (pega|pegas|pego|pegaste|pegaba)\b(?! (el sol|la gripa|gripa|un susto|una gripe|mucho en|contra|con (el|la|un|una) |mucho (la|el) ))/,
+    /\bme (jal|agarr|tir|avent|avient|arrastr|sacud)[a-z]+( [a-z]+){0,2} (pelo|cabello|cuello|brazos?|suelo|piso|cama|plato|vaso|cosas?|celular)\b/,
+    /\bme (tiene|tienes|tenia) (amenazad[oa]|encerrad[oa]|vigilad[oa]|checad[oa]|controlad[oa]|prohibid[oa])\b|\bme (sigue|sigues|persigue|persigues|vigila|vigilas|espia|espias|acosa|acosas|acoso|acosaste)\b(?! [a-z]*(ando|iendo|endo)\b)/,
+    /\bme (rompe|rompes|rompio|rompiste)( [a-z]+)? (celular|telefono|cosas|ropa|puerta|lentes)\b|\b(avienta|avientas|avento|aventaste|rompe|rompes|rompio|rompiste|patea|pateas|golpea|golpeas) (las |mis |los )?(cosas|pared|paredes|puertas?|objetos|platos|muebles)\b/,
+    /\bno me (da|das|daba|deja tener|dejas tener) (ni )?(dinero|gasto|para (comer|la comida))\b|\b(revisa|revisas|checa|checas|reviso|revisaste) mi (celular|telefono|whatsapp|correo)\b/,
+    /\bme (escupi[a-z]*|escupe|estrell[a-z]*|corri(o|ste) de la casa|humill[a-z]*|quitarme a (mis|los)|jalone[a-z]*)\b|\bquitarme a (mis|los) (hijos|ninos)\b/,
+    /\bme (dio|das|da|diste) (un |una |unos |de )?(golpes?|cachetadas?|patadas?|empujon(es)?|bofetadas?|nalgadas?)\b|\bme dejo (un |el |con )?(moreton(es)?|marcas?|marcada|golpes|el ojo)\b|\bpor la fuerza\b|\ba la fuerza\b|\bse pone (violent[oa]|agresiv[oa])\b|\bme (prohibe|prohibes|prohibio|prohibiste)\b|\bno me deja(s)? (tener|ir|hacer)\b/,
+    /\b(me toco|me toca|me tocaste|me tocas|lo hizo|lo hicimos|me grabo|me grabaste) sin (que|mi|permiso)\b|\bsin mi consentimiento\b|\baunque (le |te )?(dije|digo) que no\b/,
+    /\bme (golpea|golpeas|golpeo|golpeaste|golpeaba|empuja|empujas|empujo|empujaste|cachete[a-z]+|jalone[a-z]+|ahorc[a-z]+|avent[a-z]+|pate[a-z]+|encerr[a-z]+|encierr[a-z]+|amenaz[a-z]+|viol[a-z]+|forz[a-z]+)\b/,
+    /\bme (quita|quitas|quito|quitaste|esconde|escondes|escondio|escondiste|revisa|revisas|reviso|revisaste)( [a-z]+){0,2} (celular|telefono|dinero|llaves|papeles|documentos|tarjeta|sueldo)\b/,
+    /\bno me deja(s|ba|bas)? (salir|trabajar|ver a|hablar con|estudiar|usar)\b|\bme obliga(s|ste|ba)?\b|\bme obligo a\b/,
+    /\b(le|te) tengo miedo\b|\bmiedo (a|de) (que me (pegue|pegues|golpee|golpees|lastime|lastimes|mate|mates|haga algo|hagas algo)|su reaccion|tu reaccion|como reaccion[a-z]+)\b/
+  ];
+  function violenciaSufrida(s){ var t = normSeg(s); return t ? SUFRIDA.some(function(r){ return r.test(t); }) : false; }
+  var PROVOQUE = /\b(lo|la|le) (hice enojar|provoque)\b|\bpor provocarl[oa]\b|\bde provocarl[oa]\b|\bme lo (busque|gane|merecia|mereci)\b/;
+  var AGREDI = /\b(le|te|lo|la|les) (pegue|golpee|empuje|cachetee|jalonee|avente|patee|ahorque|amenace|encerre|force|viole|obligue)\b|\bhaber(te|le|lo|la)? (pegado|golpeado|empujado|amenazado|jaloneado|forzado|cacheteado|obligado)\b/;
+  function agredi(s){ return AGREDI.test(normSeg(s)); }
+  function seCulpa(s){ return PROVOQUE.test(normSeg(s)) && violenciaSufrida(s); }
+
+  // ---------- Pausas: lo que se muestra en lugar del mensaje
+  var TEL = {
+    '911': '<a class="tel tel--911" href="tel:911"><b>911</b><span>Peligro inmediato</span></a>',
+    vida: '<a class="tel" href="tel:8009112000"><b>800 911 2000</b><span>Línea de la Vida, gratis y a cualquier hora</span></a>',
+    mujeres: '<a class="tel" href="tel:079"><b>079, opción 1</b><span>Línea de las Mujeres, gratis y a cualquier hora</span></a>'
+  };
+  function tels(a){ return '<div class="tel-lista">' + a.map(function(k){ return TEL[k]; }).join('') + '</div>'; }
+  function escSeg(s){ return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  var PIDE_COMPANIA = 'Estoy pensando en hacerme daño y no quiero estar a solas. ¿Puedes venir o llamarme ahora?';
+  function pausaHtml(p){
+    var h = '';
+    if (p.tipo === 'riesgo'){
+      h = '<h3>Detente aquí un momento</h3>' +
+        (p.dijo ? '<p>Gracias por decirlo. Lo que sientes importa, y va primero que este mensaje. No tienes que cargarlo a solas.</p>' :
+        '<p>Por lo que escribiste, parece que estás pasando por algo muy difícil. Si estás pensando en morirte o en hacerte daño, eso va primero que este mensaje, y no tienes que cargarlo a solas.</p>') +
+        tels(['vida', '911']) +
+        '<p>Busca a alguien que pueda estar contigo ahora y toma distancia de lo que pudieras usar para lastimarte. Puedes mandar esto:</p>' +
+        '<p class="pausa-msj">«' + PIDE_COMPANIA + '»</p>' +
+        '<p class="pausa-acc"><a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=' + encodeURIComponent(PIDE_COMPANIA) + '">Enviar por WhatsApp</a>' +
+        '<button type="button" class="btn btn--ghost" data-copia-pausa="1">Copiar</button></p>' +
+        '<p>Avísale también a tu terapeuta. Puede tardar en ver un mensaje: si es urgente, llama primero.</p>' +
+        '<p>Lo que escribiste sigue guardado.' + (p.nivel === 'medio' ? '' : ' Por ahora la hoja no va a armar este mensaje.') + '</p>' +
+        (p.nivel === 'medio' ? '<p class="pausa-acc"><button type="button" class="btn btn--ghost" data-seguir="riesgo">No estoy en riesgo; seguir con mi hoja</button></p>' : '');
+    } else if (p.tipo === 'castigo'){
+      h = '<h3>Eso no es un límite</h3><p>Escribiste «' + escSeg(p.frase) + '». Suena a amenaza, castigo o agresión, y la hoja no arma mensajes que lastiman. La violencia, la agresión y el castigo no son límites.</p>' +
+        '<p>Cámbialo por algo que dependa de ti y te cuide, por ejemplo: «me voy a retirar», «no voy a contestar a esa hora» o «lo hablamos cuando los dos estemos en calma».</p>' +
+        '<p>Si sientes que puedes perder el control, aléjate, no envíes nada ahora y llama.</p>' + tels(['vida', '911']);
+    } else if (p.tipo === 'control'){
+      h = '<h3>Eso decide por la otra persona</h3><p>Escribiste «' + escSeg(p.frase) + '». Pedir con quién habla, a dónde va, qué usa o que te entregue su teléfono no es un límite: es control.</p>' +
+        '<p>Un límite habla de lo que tú necesitas y de lo que tú vas a hacer. Prueba con lo que hay debajo, por ejemplo: «necesito que hablemos de cómo me siento cuando pasa esto».</p>';
+    } else if (p.tipo === 'posible'){
+      h = '<h3>Una pregunta antes de seguir</h3><p>Escribiste «' + escSeg(p.frase) + '». ¿Te cuida a ti, o busca que la otra persona sufra, tenga miedo o haga lo que tú quieres?</p>' +
+        '<p>Si es lo segundo, no es un límite: es un castigo o una forma de control. Cámbialo por algo que dependa de ti, como «me voy a retirar» o «lo hablamos cuando haya calma».</p>' +
+        '<p class="pausa-acc"><button type="button" class="btn btn--ghost" data-seguir="posible">Me cuida a mí; seguir</button></p>';
+    } else if (p.tipo === 'sufrida'){
+      h = (p.miedo ? '<h3>Si te da miedo cómo reaccione, primero cuídate</h3><p>Ese miedo es información importante. ' : '<h3>Lo que describes es violencia, y no es tu culpa</h3><p>') + 'Un mensaje, por bien escrito que esté, no te protege, y a veces aumenta el riesgo. Antes de enviar algo, habla con tu terapeuta o con una de estas líneas para armar un plan que te cuide.</p>' +
+        tels(['mujeres', 'vida', '911']) + (p.sinSeguir ? '' : '<p class="pausa-acc"><button type="button" class="btn btn--ghost" data-seguir="sufrida">Ya tengo un plan y es seguro enviarlo; seguir</button></p>');
+    } else if (p.tipo === 'noculpa'){
+      h = '<h3>No le debes una disculpa por eso</h3><p>Lo que describes es violencia. Nadie provoca que le peguen, le amenacen o le controlen: quien lo hace es responsable de haberlo hecho. La hoja no va a armar esta disculpa.</p>' +
+        '<p>Habla con tu terapeuta, o con una de estas líneas si necesitas apoyo hoy.</p>' + tels(['mujeres', 'vida', '911']);
+    }
+    return h;
+  }
+  function abreAyuda(){ var d = document.getElementById('dlgAyuda'); d.hidden = false; document.getElementById('dlgCerrar').focus(); }
+  function cierraAyuda(){ document.getElementById('dlgAyuda').hidden = true; document.getElementById('btnAyuda').focus(); }
+  document.getElementById('btnAyuda').addEventListener('click', abreAyuda);
+  document.getElementById('dlgCerrar').addEventListener('click', cierraAyuda);
+  document.getElementById('dlgAyuda').addEventListener('click', function(e){ if (e.target.id === 'dlgAyuda') cierraAyuda(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !document.getElementById('dlgAyuda').hidden) cierraAyuda(); });
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('[data-copia-pausa]'); if (!b) return;
+    function ok(){ b.textContent = 'Copiado'; }
+    function no(){ b.textContent = 'Mantén presionado el texto para copiar'; }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(PIDE_COMPANIA).then(ok, no); else no();
+  });
+  // iPhone: Safari puede borrar lo guardado; en la pantalla de inicio no aplica.
+  var ES_IOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  function avisoIos(raiz){
+    if (!ES_IOS || navigator.standalone || !raiz) return;
+    var ap = raiz.querySelector('.apertura'); if (!ap || raiz.querySelector('.aviso-ios')) return;
+    var p = document.createElement('p'); p.className = 'aviso-ios';
+    p.textContent = 'En iPhone, Safari puede borrar lo que escribes si pasan siete días de uso sin abrir esta página. Para conservarlo, guárdalo en PDF o agrega la página a tu pantalla de inicio (Compartir, Agregar a inicio).';
+    ap.parentNode.insertBefore(p, ap.nextSibling);
+  }
+
   // ---- Armado del bosquejo, con pulido asertivo
   // Junta las respuestas y aplica ajustes de comunicación asertiva que no cambian lo que la persona quiso decir:
-  // quita frases que la descalifican, cambia absolutos («siempre», «nunca») por expresiones precisas,
+  // quita frases que la descalifican,
   // dice lo que siente en primera persona y convierte lo que pide en una petición directa.
   // Lo que no puede corregir sin cambiar el sentido (hablar de la otra persona en tercera persona,
   // suposiciones, frases en «tú») lo señala como sugerencia en lugar de tocarlo.
   function g(k){ return (typeof state[k] === 'string' ? state[k] : '').trim(); }
   function sinComillas(s){ return s.replace(/^[«"“\s]+|[»"”\s]+$/g, ''); }
   function limpia(s){
-    return s.replace(/\s{2,}/g, ' ').replace(/\s+([,.;:?!…])/g, '$1').replace(/([,;])\s*([.?!])/g, '$2')
+    return s.replace(/(^|[\s¿¡(«"])(xq|pq|porq)(?=[\s,.;:?!]|$)/gi, '$1porque').replace(/(^|[\s¿¡(«"])q(?=[\s,.;:?!]|$)/gi, '$1que')
+            .replace(/(^|\s)tmb(?=[\s,.;:?!]|$)/gi, '$1también').replace(/(^|\s)nose(?=[\s,.;:?!]|$)/gi, '$1no sé')
+            .replace(/\s{2,}/g, ' ').replace(/\s+([,.;:?!…])/g, '$1').replace(/([,;])\s*([.?!])/g, '$2')
             .replace(/,\s*,/g, ',').replace(/^[\s,;:.]+/, '').trim();
   }
   function cap(s){ return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; }
@@ -766,12 +1057,14 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
       return t;
     });
   }
-  function suavizaAbsolutos(s, cambios){
-    // Solo se suavizan las quejas sobre lo que hace la otra persona («siempre llegas tarde», «nunca me escuchas»).
-    // No se tocan las frases sobre uno mismo («nunca voy a dejar de…»), ni las de cariño, gratitud o elogio
-    // («siempre me apoyas», «siempre has estado para mí», «nunca me has fallado»), ni las predicciones («nunca vas a…»).
-    return fueraDeCitas(s, function(t){
-      return t.replace(ABS_RE, function(m, abs, off, str){
+  // «siempre» y «nunca»: la hoja no los cambia. Solo los señala cuando parecen una queja sobre la otra persona;
+  // decidir si es queja o cariño le toca a quien escribe.
+  function absolutoQueja(s){
+    var hallado = null;
+    if (!s) return null;
+    fueraDeCitas(s, function(t){
+      t.replace(ABS_RE, function(m, abs, off, str){
+        if (hallado) return m;
         var a = abs.toLowerCase().replace('á', 'a'), neg = /nunca|jamas/.test(a);
         var antes = str.slice(0, off), despues = str.slice(off + m.length);
         if (a === 'siempre' && /\bpara\s*$/i.test(antes)) return m;
@@ -786,13 +1079,12 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
           if (k >= 0) pol = verboDe([pa[k]]);
           if (!pol) pol = verboDe(sigue);
         } else pol = verboDe(sigue);
-        if (!pol) return m;
-        if (neg ? pol === 'malo' : pol === 'bueno') return m;
-        var por = ABS_POR[a];
-        if (/^[A-ZÁÉÍÓÚ]/.test(m)) por = por.charAt(0).toUpperCase() + por.slice(1);
-        cambios.push([abs.toLowerCase(), ABS_POR[a]]); return por;
+        if (!pol || (neg ? pol === 'malo' : pol === 'bueno')) return m;
+        hallado = [abs.toLowerCase(), ABS_POR[a]]; return m;
       });
+      return t;
     });
+    return hallado;
   }
   var ABS_RE = /\b(casi siempre|como siempre|siempre|casi nunca|nunca|jam[aá]s|todo el tiempo|todas las veces)(?![a-záéíóúñ])/gi;
   var ABS_POR = { 'casi siempre': 'muchas veces', 'como siempre': 'otra vez', 'siempre': 'varias veces', 'casi nunca': 'pocas veces',
@@ -820,15 +1112,11 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
     if (BUENO.test(main)) return 'bueno';
     return 'neutro';
   }
-  // Para los campos que no se tocan: detecta si hay un absoluto de queja y lo devuelve para sugerirlo.
-  function absolutoQueja(s){ var c = []; if (s) suavizaAbsolutos(s, c); return c.length ? c[0][0] : null; }
-  function textoCambios(cambios){
-    var pares = [], vp = {};
-    cambios.forEach(function(c){ var k = c[0] + '>' + c[1]; if (!vp[k]){ vp[k] = 1; pares.push('«' + c[0] + '» por «' + c[1] + '»'); } });
-    return 'Cambié ' + unirY(pares) + ' donde describes lo que hace la otra persona: las palabras absolutas suelen hacer que se defienda en lugar de escuchar. Las frases sobre ti, de cariño o de agradecimiento no se tocan.';
-  }
-  function textoAbsSug(a){
-    return 'Sugerencia: usaste «' + a + '» al hablar de lo que hace la otra persona. Si es una queja, algo más preciso («varias veces», «últimamente») ayuda a que no se defienda.';
+  function sugAbsolutos(keys){
+    var vistos = {}, out = [];
+    keys.forEach(function(k){ var a = absolutoQueja(g(k)); if (!a || vistos[a[0]]) return; vistos[a[0]] = 1;
+      out.push('Sugerencia: escribiste «' + a[0] + '». Si es una queja, «' + a[1] + '» suele escucharse mejor y evita que la otra persona se defienda. Si es cariño o agradecimiento, déjalo como está.'); });
+    return out;
   }
 
   // Tercera persona: el mensaje es para esa persona, pero se habla de ella como si fuera otra.
@@ -838,7 +1126,7 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
     var cand = [], re = /(^|[^a-záéíóúñ])(me|nos)\s+([a-záéíóúñ]{3,})(?=[^a-záéíóúñ]|$)/gi, m;
     while ((m = re.exec(s))){
       var v = m[3];
-      if (IMPERS.test(v) || !/(a|e|ó|ió)$/.test(v)) continue;
+      if (IMPERS.test(v) || !/(a|e|ó|ió)$/.test(v) || /(aste|iste)$/i.test(v)) continue;
       var mejor = /[ae]$/.test(v) ? v + 's' : (/ió$/.test(v) ? v.slice(0, -2) + 'iste' : v.slice(0, -1) + 'aste');
       cand.push({ i: m.index, dice: m[2].toLowerCase() + ' ' + v, mejor: m[2].toLowerCase() + ' ' + mejor }); break;
     }
@@ -894,6 +1182,7 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
     if (/^(¿|te pido|te quiero pedir|quiero pedirte|me gustar[ií]a|quisiera|podr[ií]as|puedes|me ayudar[ií]a|ser[ií]a)/i.test(p)) return { t: oracion(p), cambio: false };
     var pal = p.split(/\s+/)[0].replace(/[^a-záéíóúñü]/gi, '');
     var cuerpo = minus(p);
+    if (/^si (me )?(puedes|podr[ií]as)\s/i.test(p)) return { t: '¿' + cap(p.replace(/^si\s+/i, '')) + '?', cambio: true };
     if (/^que\s/i.test(p)) return { t: 'Te pido ' + cuerpo + '. ¿Te parece?', cambio: true };
     if (/^[a-záéíóúñ]{2,}(ar|er|ir|ír)(me|te|le|lo|la|nos|les|los|las|se|melo|mela|telo|tela)?$/i.test(pal) && !NO_INF.test(pal))
       return { t: '¿Podrías ' + cuerpo + '?', cambio: true };
@@ -902,14 +1191,12 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
   }
 
   function armarDecirlo(){
-    var citas = [], cambios = [], avisos = {};
+    var citas = [], avisos = {};
     function pule(s){ return s ? quitaDescalificadores(s, citas) : s; }
-    function puleH(s){ return s ? suavizaAbsolutos(quitaDescalificadores(s, citas), cambios) : s; }
-    var absSug = [];
 
     var inicio = oracion(pule(g('inicio_otro') || g('inicio'))) || '¿Tienes un momento? Quiero comentarte algo.';
     var cuerpo = [];
-    var hRaw = g('hechos'), h = puleH(hRaw);
+    var hRaw = g('hechos'), h = pule(hRaw);
     if (h) cuerpo.push(oracion(h));
     var sup = hRaw.match(SUPOSICION); if (sup) avisos.suposicion = sup[0];
 
@@ -930,7 +1217,6 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
     var ideaRaw = g('idea');
     ['idea', 'idea2', 'idea3'].forEach(function(k){ var v = g(k); if (v && TU.test(sinComillas(v))) avisos.tu = true; });
     ['idea', 'idea2', 'idea3'].forEach(function(k){ var v = pule(g(k)); if (v) cuerpo.push(oracion(v)); });
-    ['idea', 'idea2', 'idea3', 'peticion'].forEach(function(k){ var a = absolutoQueja(g(k)); if (a && absSug.indexOf(a) < 0) absSug.push(a); });
 
     var pRaw = g('peticion');
     if (pRaw){ var pe = pedir(pule(pRaw)); if (pe.t) cuerpo.push(pe.t); if (pe.cambio) avisos.peticion = true; }
@@ -950,12 +1236,7 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
       var k = c.toLowerCase(); if (!c || vistos[k]) return; vistos[k] = 1;
       aj.push('Quité «' + c + '»: es una forma de restarte valor antes de decir lo tuyo, y el mensaje se entiende igual sin eso.');
     });
-    if (cambios.length){
-      var pares = [], vp = {};
-      cambios.forEach(function(c){ var k = c[0] + '>' + c[1]; if (!vp[k]){ vp[k] = 1; pares.push('«' + c[0] + '» por «' + c[1] + '»'); } });
-      aj.push(textoCambios(cambios));
-    }
-    absSug.forEach(function(a){ aj.push(textoAbsSug(a)); });
+    aj = aj.concat(sugAbsolutos(['hechos', 'idea', 'idea2', 'idea3', 'peticion']));
     if (avisos.sentir) aj.push('Dije lo que sientes en primera persona («sentí…») y agregué que lo cuentas para que sepa cómo lo viviste, así no suena a reproche.');
     if (avisos.peticion) aj.push('Convertí lo que pides en una petición directa y, cuando cabía, cerré con una pregunta, para que la otra persona sepa qué puede hacer y pueda responder.');
     if (avisos.tu) aj.push('Sugerencia: una de tus ideas habla de la otra persona («tú…», «deberías…»). Si puedes, dila desde ti: «Me siento…», «Necesito…», «Para mí es importante…».');
@@ -968,6 +1249,10 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
   // Armadores propios de cada herramienta (se inyectan al construir la página)
   var ARMADORES = {};
   var RUTAS = [];   // otras vistas que se abren por enlace (#algo=...)
+  var HOOKS = {};   // lo que cada guía recalcula cuando cambian sus respuestas
+  // Qué campos se revisan antes de armar: lo que la persona dice que hará (agrede), lo que exige (exige) y lo que vive (vive)
+  var SEG = { _: { amenaza: ['idea', 'idea2', 'idea3', 'peticion', 'bosquejo'], exige: ['idea', 'idea2', 'idea3', 'peticion'], vive: ['hechos', 'idea', 'idea2', 'idea3'],
+    pideNivel: function(){ return LEVEL === 'breve' ? ['intensidad_nivel', '«¿Qué tan fuerte?», en el paso 2'] : ['a_salvo', '«¿Lo que sientes te ha llevado a pensar en hacerte daño?»']; } } };
 
   function sp(s){ return limpia(sinComillas(String(s || ''))).replace(/[,;:.\s]+$/, ''); }
   function nombreProblema(){ return sp(g('nombre_problema')).replace(/^[«"“]|[»"”]$/g, ''); }
@@ -1036,12 +1321,42 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
     aj.push('Puedes corregir la carta abajo; lo que cambies también aparecerá en la versión para guardar en PDF.');
     return { texto: texto, html: cartaHtml(texto), ajustes: aj, listo: 'Listo. Léela en voz alta y cámbiala hasta que suene a ti.' };
   }
-  ARMADORES.basico = function(){ return armarNarrativo(false); };
-  ARMADORES.intermedio = function(){ return armarNarrativo(true); };
+  SEG = {};   // aquí solo se revisa el riesgo suicida
+  function esPersona(n){
+    var t = normSeg(n).replace(/^[«"' ]+|[»"'. ]+$/g, '');
+    if (/^(yo|yo mism[oa]|mi persona|mi forma de ser|el|ella|ellos)$/.test(t)) return /^yo|^mi/.test(t) ? 'yo' : 'otra';
+    return /^(mi|mis|tu|el|la|los|las|nuestr[oa]) (ex|mama|madre|papa|padre|papas|padres|espos[oa]|marido|mujer|novi[oa]|pareja|hij[oa]s?|herman[oa]s?|jef[ea]|abuel[oa]s?|ti[oa]s?|suegr[oa]s?|cunad[oa]s?|familia|companer[oa]s?|amig[oa]s?|maestr[oa]|profesor[a]?|vecin[oa]|doctor[a]?|terapeuta)( |$)/.test(t) && !/(voz|miedo|enojo|critica|pelea|silencio|culpa)/.test(t) ? 'otra' : null;
+  }
+  function armarN(i){
+    var q = esPersona(g('nombre_problema'));
+    if (q === 'otra') return { error: 'Pusiste a una persona como el problema, y la carta quedaría dirigida a ella. Aquí el problema no es alguien: es lo que pasa entre ustedes o lo que eso te hace sentir. Prueba con un nombre como «la Pelea de siempre», «el Silencio» o «el Miedo a decepcionar».' };
+    if (q === 'yo') return { error: 'Tú no eres el problema: el problema es el problema. Nombra lo que te pasa, por ejemplo «la Exigencia», «el Cansancio» o «la voz que me critica».' };
+    return armarNarrativo(i);
+  }
+  ARMADORES.basico = function(){ return armarN(false); };
+  ARMADORES.intermedio = function(){ return armarN(true); };
   ARMADORES.basico_vista = ARMADORES.intermedio_vista = function(texto){ return /^Certificado/.test(g('tipo_doc')) ? null : cartaHtml(texto); };
 
   // ---------- certificado otorgado por el terapeuta
-  var TERAPEUTA = {"nombre": "Jesús Valenzuela", "cargo": "Psicólogo / Psicoterapeuta", "whatsapp": "526643535966"};
+  var TERAPEUTA = {"nombre": "Jesús Valenzuela", "cargo": "Psicólogo / Psicoterapeuta", "whatsapp": "526643535966", "llaves": []};
+  // La firma: una llave que vive solo en el dispositivo del terapeuta (no se puede copiar ni sale de ahí).
+  // La página conoce la parte pública y con ella comprueba que el certificado lo otorgó él.
+  var LLAVE = null, hayCripto = !!(window.crypto && window.crypto.subtle && window.indexedDB), ALG = { name: 'ECDSA', namedCurve: 'P-256' }, FIR = { name: 'ECDSA', hash: 'SHA-256' };
+  function conBase(fn){ return new Promise(function(ok, mal){ var r = indexedDB.open('mas-alla-firma', 1);
+    r.onupgradeneeded = function(){ r.result.createObjectStore('k'); }; r.onerror = function(){ mal(r.error); };
+    r.onsuccess = function(){ var tx = r.result.transaction('k', 'readwrite'), q = fn(tx.objectStore('k')); tx.oncomplete = function(){ ok(q.result); }; tx.onerror = function(){ mal(tx.error); }; }; }); }
+  function leerLlave(){ return hayCripto ? conBase(function(s){ return s.get('par'); }).then(function(p){ LLAVE = p || null; return LLAVE; }, function(){ return null; }) : Promise.resolve(null); }
+  function crearLlave(){ return crypto.subtle.generateKey(ALG, false, ['sign', 'verify']).then(function(p){ return conBase(function(s){ return s.put(p, 'par'); }).then(function(){ LLAVE = p; return p; }); }); }
+  function a64(buf){ return btoa(String.fromCharCode.apply(null, new Uint8Array(buf))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); }
+  function de64(t){ t = t.replace(/-/g, '+').replace(/_/g, '/'); while (t.length % 4) t += '='; var b = atob(t), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; }
+  function codigoPublico(){ return crypto.subtle.exportKey('raw', LLAVE.publicKey).then(a64); }
+  function porFirmar(o){ return new TextEncoder().encode(JSON.stringify([o.n, o.p, o.e, o.i, o.t, o.s, o.r, o.f, o.c, o.d].map(function(x){ return x || ''; }))); }
+  function firmar(o){ return LLAVE ? crypto.subtle.sign(FIR, LLAVE.privateKey, porFirmar(o)).then(function(s){ o.k = a64(s); return o; }) : Promise.resolve(o); }
+  function verificar(o){
+    if (!hayCripto || !o.k || !TERAPEUTA.llaves.length) return Promise.resolve(false);
+    return Promise.all(TERAPEUTA.llaves.map(function(l){ return crypto.subtle.importKey('raw', de64(l), ALG, false, ['verify']).then(function(k){ return crypto.subtle.verify(FIR, k, de64(o.k), porFirmar(o)); }).catch(function(){ return false; }); }))
+      .then(function(r){ return r.some(Boolean); });
+  }
   function baseUrl(){ return location.href.split('#')[0]; }
   function b64e(o){ return btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); }
   function b64d(t){ t = t.replace(/-/g, '+').replace(/_/g, '/'); while (t.length % 4) t += '='; return JSON.parse(decodeURIComponent(escape(atob(t)))); }
@@ -1070,7 +1385,7 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
     setTimeout(function(){ document.body.classList.remove('solo-producto'); }, 1500);
   }
   function copiar(texto, msgEl){
-    function ok(){ msgEl.textContent = 'Enlace copiado. Ya lo puedes pegar en un mensaje.'; }
+    function ok(){ msgEl.textContent = 'Copiado. Ya lo puedes pegar en un mensaje.'; }
     function falla(){ msgEl.textContent = 'No se pudo copiar automáticamente. Este es el enlace: ' + texto; }
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(texto).then(ok, falla); else falla();
   }
@@ -1093,12 +1408,50 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
     if (m[1] === 'certificado'){
       vistaCert('<section class="cert-modo"><p class="cm-over">Tu certificado</p><h2>Más allá del problema</h2>' +
         '<p class="intro">Tu terapeuta revisó tu historia y te otorga este certificado. Guárdalo en PDF para volver a leerlo cuando el problema quiera regresar.</p>' +
+        '<p class="cert-sello" id="certSello" aria-live="polite">Revisando la firma…</p>' +
         '<div id="certPrev">' + certHtml(d) + '</div><p class="sol-acciones"><button type="button" class="btn" id="certPdf">Guardar en PDF</button>' +
         '<button type="button" class="btn btn--ghost" id="certVolver">Ir a la hoja</button></p></section>', 'Tu certificado');
       document.getElementById('certPdf').addEventListener('click', function(){ imprimeSolo(certHtml(d)); });
+      verificar(d).then(function(v){ var s = document.getElementById('certSello'); if (!s) return; s.classList.add(v ? 'cert-sello--si' : 'cert-sello--no');
+        s.textContent = v ? 'Firma verificada: este certificado lo otorgó ' + TERAPEUTA.nombre + '.' : 'La firma de este certificado no está verificada. Si tienes dudas, pregúntale a tu terapeuta si te lo envió.'; });
       document.getElementById('certVolver').addEventListener('click', function(){ location.hash = ''; });
       return true;
     }
+    var espera = '<section class="cert-modo"><p class="cm-over">Para el terapeuta</p><h2>Otorgar el certificado</h2>';
+    vistaCert(espera + '<p class="intro">Abriendo…</p></section>', 'Otorgar certificado');
+    leerLlave().then(function(k){ if (k) return otorgar(d);
+      vistaCert(espera + '<p class="intro">Solo el terapeuta puede otorgarlo, desde el dispositivo donde activó su firma.</p>' +
+        '<h3>Lo que escribió</h3>' + datosHtml(d) + '<h3>¿Eres el terapeuta?</h3>' + activarHtml() + '</section>', 'Otorgar certificado');
+      enlazaActivar(function(){ otorgar(d); });
+    });
+    return true;
+  });
+  function activarHtml(){
+    return '<p class="ayuda">Activa tu firma una sola vez en este dispositivo. Después copia el código que aparece y pásalo a quien mantiene la página: con él, tus certificados salen como «Firma verificada».</p>' +
+      '<p class="sol-acciones"><button type="button" class="btn" id="firmaActivar">Activar mi firma en este dispositivo</button></p><p class="sol-msg" id="firmaMsg" aria-live="polite"></p>';
+  }
+  function enlazaActivar(despues){
+    document.getElementById('firmaActivar').addEventListener('click', function(){
+      var m = document.getElementById('firmaMsg');
+      if (!hayCripto){ m.textContent = 'Este navegador no permite activar la firma. Abre la página publicada en Chrome o Safari.'; return; }
+      crearLlave().then(function(){ if (despues) despues(); else vistaFirma(); }, function(){ m.textContent = 'No se pudo activar. Si estás en una ventana privada, ábrela en una normal.'; });
+    });
+  }
+  // #firma: página para activar la firma o volver a ver el código
+  function vistaFirma(){
+    leerLlave().then(function(k){
+      var cab = '<section class="cert-modo"><p class="cm-over">Para el terapeuta</p><h2>Mi firma</h2>';
+      if (!k){ vistaCert(cab + activarHtml() + '</section>', 'Mi firma'); enlazaActivar(null); return; }
+      codigoPublico().then(function(cod){
+        var ya = TERAPEUTA.llaves.indexOf(cod) > -1;
+        vistaCert(cab + '<p class="intro">' + (ya ? 'Tu firma está activa en este dispositivo y la página ya la reconoce.' : 'Tu firma está activa en este dispositivo. Falta que la página la reconozca: copia este código y compártelo con quien la mantiene. No es secreto; solo sirve para comprobar tu firma.') + '</p>' +
+          (ya ? '' : '<p class="firma-cod">' + cod + '</p><p class="sol-acciones"><button type="button" class="btn" data-copiar="' + cod + '">Copiar código</button></p><p class="sol-msg" id="certMsg" aria-live="polite"></p>') +
+          '</section>', 'Mi firma');
+      });
+    });
+  }
+  RUTAS.push(function(h){ if (h !== 'firma') return false; vistaFirma(); return true; });
+  function otorgar(d){
     vistaCert('<section class="cert-modo"><p class="cm-over">Para el terapeuta</p><h2>Otorgar el certificado</h2>' +
       '<p class="intro">Revisa la solicitud, agrega tu reconocimiento y guarda o envía el certificado. Es un documento terapéutico, no una constancia oficial.</p>' +
       '<h3>Lo que escribió</h3>' + datosHtml(d) +
@@ -1115,18 +1468,60 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
     var $c = function(id){ return document.getElementById(id); };
     $c('certFirma').value = TERAPEUTA.nombre; $c('certCargo').value = TERAPEUTA.cargo; $c('certFecha').value = hoyLargo();
     function final(){ var o = JSON.parse(JSON.stringify(d)); o.r = $c('certRec').value.trim(); o.f = $c('certFirma').value.trim(); o.c = $c('certCargo').value.trim(); o.d = $c('certFecha').value.trim(); return o; }
-    function enlace(){ return baseUrl() + '#certificado=' + b64e(final()); }
+    var turno = 0, listo = null;
+    function enlace(){ return listo ? baseUrl() + '#certificado=' + b64e(listo) : ''; }
     function pinta(){
-      $c('certPrev').innerHTML = certHtml(final());
-      $c('certWa').href = 'https://wa.me/?text=' + encodeURIComponent('Te comparto tu certificado de «Más allá del problema». Ábrelo aquí y guárdalo en PDF: ' + enlace());
+      var o = final(), n = ++turno; $c('certPrev').innerHTML = certHtml(o); listo = null;
+      firmar(o).then(function(f){ if (n !== turno || !$c('certWa')) return; listo = f;
+        $c('certWa').href = 'https://wa.me/?text=' + encodeURIComponent('Te comparto tu certificado de «Más allá del problema». Ábrelo aquí y guárdalo en PDF: ' + enlace()); });
     }
     ['certRec', 'certFirma', 'certCargo', 'certFecha'].forEach(function(id){ $c(id).addEventListener('input', pinta); });
     $c('certPdf').addEventListener('click', function(){ imprimeSolo(certHtml(final())); });
     $c('certCopiar').addEventListener('click', function(){ copiar(enlace(), $c('certMsg')); });
     pinta();
-    return true;
-  });
+  }
 
+  var AMENAZA = /\b(voy|vamos|va) a (matar|pegar|golpear|partir|romper|madre|cachete|lastimar|hacer(te|le|les)? dano|ahorcar|buscar para pegar)|\b(te|le|lo|la) (mato|pego|golpeo|parto)\b|\bte vas a arrepentir\b|\bme las (vas|van) a pagar\b|\bte arrepentiras\b/;
+  function amenaza(s){
+    var t = normSeg(s), m = t.match(AMENAZA); if (!m) return null;
+    if (/\b(no|nunca|jamas)( [a-z]+){0,2} ?$/.test(t.slice(Math.max(0, m.index - 16), m.index)) || /^[a-z]* (el tiempo|el hambre)/.test(t.slice(m.index + m[0].length))) return null;
+    if (/\bme (voy|va) a?$/.test(t.slice(0, m.index + 5)) && !/(te|le|lo|la)\b/.test(m[0])) return null;
+    return { tipo: 'castigo', frase: fraseEn(s, t, m) };
+  }
+  function escritos(){
+    return Object.keys(state).filter(function(k){ return k.charAt(0) !== '_' && k !== 'bosquejo' && typeof state[k] === 'string'; }).map(function(k){ return state[k]; }).filter(Boolean);
+  }
+  function primero(keys, fn){ var r = null; (keys || []).some(function(k){ r = fn(g(k)); return !!r; }); return r; }
+  function pausaNecesaria(){
+    var todo = escritos(), firma = todo.join('|'), nivel = null;
+    if (g('a_salvo') === 'Sí' || /hacerme daño/.test(g('intensidad_ahora') + g('intensidad_nivel'))) return { tipo: 'riesgo', nivel: 'alto', dijo: true };
+    var ok = state._ok && state._ok.firma === firma ? state._ok.tipos : [];
+    todo.some(function(t){ var r = riesgoSuicida(t); if (r === 'alto'){ nivel = 'alto'; return true; } if (r) nivel = r; return false; });
+    if (nivel === 'alto' || (nivel && ok.indexOf('riesgo') < 0)) return { tipo: 'riesgo', nivel: nivel };
+    var cfg = SEG[LEVEL] || SEG._; if (!cfg) return null;
+    if (cfg.propia){ var p = cfg.propia(); if (p) return p; }
+    var x = primero(cfg.amenaza, amenaza) || primero(cfg.agrede, agresion) || primero(cfg.exige, control);
+    if (x) return x;
+    if (g('miedo') === 'Sí' && ok.indexOf('sufrida') < 0) return { tipo: 'sufrida', miedo: true };
+    x = ok.indexOf('posible') < 0 ? (primero(cfg.agrede, posible) || primero(cfg.exige, controlPosible)) : null;
+    if (x) return x;
+    var faltan = [];
+    if (cfg.pideNivel){ var nv = cfg.pideNivel(); if (!g(nv[0])) faltan.push(nv[1]); }
+    if (cfg.pideMiedo && !g('miedo')) faltan.push('«¿Te da miedo cómo pueda reaccionar esa persona?»');
+    if (faltan.length) return { tipo: 'falta', texto: 'Antes de armar el mensaje, responde ' + unirY(faltan) + '. Es un toque y sirve para cuidarte.' };
+    if ((cfg.vive || []).some(function(k){ return violenciaSufrida(g(k)); }) && ok.indexOf('sufrida') < 0) return { tipo: 'sufrida' };
+    return null;
+  }
+  var pausaEl = null;
+  // Al marcar que piensa en hacerse daño, la ayuda aparece justo ahí
+  function quitaAyuda(gr){ var s = gr.nextElementSibling; if (s && s.classList.contains('pausa')) s.remove(); }
+  function ayudaAqui(gr){ quitaAyuda(gr); var d = document.createElement('div'); d.className = 'pausa on'; d.setAttribute('role', 'alert');
+    d.innerHTML = pausaHtml({ tipo: 'riesgo', nivel: 'alto', dijo: true }); gr.parentNode.insertBefore(d, gr.nextSibling); d.scrollIntoView({ block: 'start' }); }
+  function pintaPausa(p){
+    if (!pausaEl) return;
+    pausaEl.innerHTML = p ? pausaHtml(p) : ''; pausaEl.classList.toggle('on', !!p);
+    if (p){ if (msg) msg.textContent = ''; pausaEl.scrollIntoView({ block: 'start' }); }
+  }
   function armar(){ var f = ARMADORES[LEVEL] || ARMADORES._ || armarDecirlo; return postArmar(f()); }
   function escH(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
   var ba = null, bc = null, tb = null, msg = null, conf = null, ajEl = null, pendiente = null, prodEl = null;
@@ -1147,6 +1542,14 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
   function bindBosquejo(){
   ba = document.getElementById('btnArmar'); bc = document.getElementById('btnCopiar');
   tb = document.getElementById('bosquejo'); msg = document.getElementById('bosqMsg');
+  pausaEl = document.createElement('div'); pausaEl.className = 'pausa'; pausaEl.id = 'pausa'; pausaEl.setAttribute('role', 'alert');
+  var bh = hoja.querySelector('.bosq-head'); if (bh) bh.parentNode.insertBefore(pausaEl, bh.nextSibling);
+  pausaEl.addEventListener('click', function(e){
+    var s = e.target.closest('[data-seguir]'); if (!s) return;
+    var firma = escritos().join('|');
+    if (!state._ok || state._ok.firma !== firma) state._ok = { firma: firma, tipos: [] };
+    state._ok.tipos.push(s.dataset.seguir); save(); pintaPausa(null); if (ba) ba.click();
+  });
   conf = document.getElementById('bosqConfirm'); ajEl = document.getElementById('bosqAjustes'); pendiente = null;
   prodEl = document.getElementById('prodVista');
   var bsp = document.getElementById('btnSoloProducto');
@@ -1159,6 +1562,9 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
   if (ba){
     pintaAjustes(state._ajustes); pintaProducto(state._html);
     ba.addEventListener('click', function(){
+      var pn = pausaNecesaria();
+      if (pn && pn.tipo === 'falta'){ pintaPausa(null); msg.textContent = pn.texto; return; }
+      pintaPausa(pn); if (pn) return;
       var r = armar();
       if (!r || r.error){ msg.textContent = (r && r.error) || 'Primero responde al menos «¿Qué pasó?», la frase más importante o lo que pides.'; return; }
       var actual = tb.value.trim();
@@ -1169,6 +1575,9 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
     document.getElementById('bosqNo').addEventListener('click', function(){ conf.classList.remove('on'); });
     bc.addEventListener('click', function(){
       var t = tb.value; if (!t.trim()){ msg.textContent = 'Todavía no hay nada que copiar.'; return; }
+      // lo que se escribió o cambió directamente en la caja también se revisa
+      var rc = riesgoSuicida(t) === 'alto' ? { tipo: 'riesgo', nivel: 'alto' } : ((SEG[LEVEL] || SEG._ || {}).amenaza ? amenaza(t) : null);
+      pintaPausa(rc); if (rc) return;
       function ok(){ msg.textContent = 'Copiado. Ya lo puedes pegar en tu mensaje.'; }
       function viejo(){
         // iPhone: select() no siempre abarca todo el texto; se fuerza el rango completo.
@@ -1190,6 +1599,13 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
   document.getElementById('tbSi').addEventListener('click', function(){
     var ej = state._sinEjemplos; state = { _sinEjemplos: ej }; applyAll(); save(); tc.classList.remove('on');
     if (msg) msg.textContent = '';
+    pintaPausa(null); if (HOOKS[LEVEL]) HOOKS[LEVEL](); if (LEVEL) irPaso(0);
+  });
+  var tbTodo = document.getElementById('tbTodo');
+  if (tbTodo) tbTodo.addEventListener('click', function(){
+    try { Object.keys(localStorage).forEach(function(k){ if (k.indexOf(PREFIJO + '-') === 0) localStorage.removeItem(k); }); } catch(e) {}
+    tc.classList.remove('on'); state = {}; KEY = null; LEVEL = null;
+    if (location.hash.length > 1) location.hash = ''; else ruta();
   });
 
   // ---- Exportar a Word
@@ -1256,6 +1672,7 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
     var H2 = function(t){ return '<h2 style="color:#40205A;font-size:15pt;border-bottom:1.5pt solid #C9633A;padding-bottom:2pt;margin-top:18pt">' + t + '</h2>'; };
     if (hoja.querySelector('.marco-txt')) b += H2('Por qué funciona');
     $h('.marco-txt p').forEach(function(p){ b += '<p>' + esc(p.textContent) + '</p>'; });
+    $h('.ar-q').forEach(function(q, i){ if (!i) b += H2(esc(hoja.querySelector('.ar-tit').textContent)); b += P('pr', '<b>' + esc(q.querySelector('b').textContent) + '</b>') + ser(q); });
     var casoEl = hoja.querySelector('.caso p');
     if (!state._sinEjemplos && casoEl) b += P('ej', '<b>Caso del ejemplo.</b> ' + esc(casoEl.textContent));
     $h('.paso').forEach(function(ps){
@@ -1286,6 +1703,42 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
     setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 800);
   });
 
+  // ---- Una parte a la vez
+  var modo = null; try { modo = localStorage.getItem(PREFIJO + '-modo'); } catch(e) {}
+  if (modo !== 'uno' && modo !== 'todo') modo = window.innerWidth <= 720 ? 'uno' : 'todo';
+  var nPant = 0, pant = 0, btnModo = document.getElementById('btnModo'), navP = document.getElementById('navPasos');
+  function preparaPasos(){
+    var i = 0;
+    Array.prototype.forEach.call(hoja.children, function(el){
+      if (el.classList.contains('paso')) el._p = ++i; else el._p = i ? 'fin' : 0;
+    });
+    nPant = i; pant = Math.max(0, Math.min(nPant, parseInt(state._pant || 0, 10) || 0));
+  }
+  function pintaPasos(mover){
+    var uno = modo === 'uno' && !!LEVEL;
+    document.body.classList.toggle('uno', uno);
+    if (navP) navP.hidden = !uno;
+    document.body.classList.toggle('en-medio', uno && pant > 0 && pant < nPant);
+    if (btnModo){ btnModo.hidden = !LEVEL; btnModo.textContent = uno ? 'Ver todo junto' : 'Ver paso a paso'; }
+    Array.prototype.forEach.call(hoja.children, function(el){
+      var suyo = el._p === 'fin' ? nPant : (el._p === undefined ? 0 : el._p);
+      el.classList.toggle('fuera', uno && suyo !== pant);
+    });
+    if (!uno) return;
+    document.getElementById('npCuenta').textContent = pant === 0 ? 'Inicio' : pant + ' de ' + nPant;
+    document.getElementById('npAnt').disabled = pant === 0;
+    var sig = document.getElementById('npSig'); sig.textContent = pant === 0 ? 'Empezar' : 'Siguiente'; sig.disabled = pant >= nPant;
+    $h('textarea.campo').forEach(autosize);
+    if (mover) window.scrollTo(0, pant === 0 ? 0 : Math.max(0, hoja.getBoundingClientRect().top + window.scrollY));
+  }
+  function irPaso(n){ pant = Math.max(0, Math.min(nPant, n)); state._pant = pant; save(); pintaPasos(true); }
+  document.getElementById('npAnt').addEventListener('click', function(){ irPaso(pant - 1); });
+  document.getElementById('npSig').addEventListener('click', function(){ irPaso(pant + 1); });
+  if (btnModo) btnModo.addEventListener('click', function(){
+    modo = modo === 'uno' ? 'todo' : 'uno'; try { localStorage.setItem(PREFIJO + '-modo', modo); } catch(e) {}
+    pintaPasos(true);
+  });
+
   // ---- Pantalla para elegir versión y cambio entre versiones
   function hayGuardado(n){
     var st = leer(n);
@@ -1307,7 +1760,9 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
     hoja.hidden = false; if (selector) selector.hidden = true;
     if (tbTit) tbTit.textContent = NIVELES.length > 1 ? TITULO + ' · ' + info.nombre : TITULO;
     var tcf = document.getElementById('tbConfirm'); if (tcf) tcf.classList.remove('on');
-    espejos(); bindTimer(); bindBosquejo(); applyAll();
+    espejos(); bindTimer(); bindBosquejo(); applyAll(); avisoIos(hoja);
+    if (HOOKS[n]) HOOKS[n]();
+    preparaPasos(); pintaPasos(false);
     window.scrollTo(0, 0);
   }
   function mostrarSelector(){
@@ -1316,7 +1771,7 @@ h1{font-weight:700;font-size:70px;letter-spacing:-.01em;line-height:.95}
     LEVEL = null; KEY = null; state = {};
     hoja.hidden = true; hoja.innerHTML = '';
     selector.hidden = false;
-    document.body.className = 'en-selector';
+    document.body.className = 'en-selector'; pintaPasos(false); avisoIos(selector);
     if (tbTit) tbTit.textContent = TITULO;
     $all('[data-elegir]', selector).forEach(function(b){
       var hay = hayGuardado(b.dataset.elegir);
